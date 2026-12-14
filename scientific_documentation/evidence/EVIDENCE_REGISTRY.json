@@ -1,0 +1,205 @@
+[
+  {
+    "id": "E01",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\feature_groups.json",
+    "sha256": "0c4914014c893f39ddc1e1b2a541c0519b1c1f0fe9d1913e51b2cddf1962797d",
+    "included_copy": "evidence/E01_feature_groups.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E02",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\selection_protocol.json",
+    "sha256": "2627ce94c95f17898709f00f485a977236dfdec5d02584301e795b63c76a07f3",
+    "included_copy": "evidence/E02_selection_protocol.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E03",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\NoBehavior.json",
+    "sha256": "6a680b976bc1ff25d36953def204b186f032a404f668a5d3930e0d580395976d",
+    "included_copy": "evidence/E03_NoBehavior.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E04",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\reuse_validation.json",
+    "sha256": "d1d569bec99de3adbdaed648ab58d510484c402c971ef8c3113257e91a4007a5",
+    "included_copy": "evidence/E04_reuse_validation.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E05",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\ablation_results.csv",
+    "sha256": "6da720a47fcab02475ded7e8f8e9440d50638f2cfab012055de9a864876fc021",
+    "included_copy": "evidence/E05_ablation_results.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E06",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\innovation_results.csv",
+    "sha256": "4c03517d1baa7563986e285081f8dd36f245dc5c754f5dedc6b5f1fcb62e19c7",
+    "included_copy": "evidence/E06_innovation_results.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E07",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\operational_candidate_comparison.csv",
+    "sha256": "fd7f048a79f047f2418b07b640ba66ba9b8a42b6bb2bd4feaefd2534e4fe7d34",
+    "included_copy": "evidence/E07_operational_candidate_comparison.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E08",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\calibration_comparison.csv",
+    "sha256": "f4407c7c3e9b1b48cb4f558291882570ff7011a3f532b7b78b7809ffadeba210",
+    "included_copy": "evidence/E08_calibration_comparison.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E09",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\final_selection.json",
+    "sha256": "1ed305067948f70ea65c531f28a0d95d6db645f5058a9d65fbde4aebc8fff009",
+    "included_copy": "evidence/E09_final_selection.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E10",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\operational_freeze.json",
+    "sha256": "cb53e5d4b63f6d20d0e583f35ded0b40c4fe8001ebf05f9bdd2a840288001e7c",
+    "included_copy": "evidence/E10_operational_freeze.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E11",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\historical_test_evaluation.json",
+    "sha256": "35e2823b8de9b156e73872f48d465dbd432658d92b4b0dc719bac3cd339c0cd9",
+    "included_copy": "evidence/E11_historical_test_evaluation.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E12",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\inference_latency.csv",
+    "sha256": "ab09286ff2cbce33cd4d535f0b304a3846e3ceb512f72455e0814b8df46799c2",
+    "included_copy": "evidence/E12_inference_latency.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E13",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\alert_budget_results.csv",
+    "sha256": "e87e0148e72cec10430cb13eeff2143f52cbeab49b16164bdc737be90ccea746",
+    "included_copy": "evidence/E13_alert_budget_results.csv",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E14",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\NoBehavior17_portable_metadata.json",
+    "sha256": "8a050ff28220a470c2d957b77128b245b6bdd7f0a5af38250347430e1d63179e",
+    "included_copy": "evidence/E14_NoBehavior17_portable_metadata.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E15",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\research\\training_feature_groups.json",
+    "sha256": "ba27e4e3f524114d23665b856d7dcb37b18274bb063453a571762cf0ae0d4678",
+    "included_copy": "evidence/E15_training_feature_groups.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E16",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\final_case_parity.json",
+    "sha256": "8ec82969ee5282e40547fa795bcadf1726208cefcc033c22643da6d26c56fde2",
+    "included_copy": "evidence/E16_final_case_parity.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E17",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\legacy_case_predictions.json",
+    "sha256": "12310bcb22505cc198169fed60a0fb5064f602adba612ae5d0194d10010f6d77",
+    "included_copy": "evidence/E17_legacy_case_predictions.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E18",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\wp1_group_provenance.json",
+    "sha256": "6a8e995de19cbdd15a5e7d71e6257417cd4fde5150df59eb9b9d97fe2de1bdef",
+    "included_copy": "evidence/E18_wp1_group_provenance.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E19",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\no_behavior17_portable_verification.json",
+    "sha256": "fa17e993ac2f1d7dc0e129bdfe5584555df4e00879c22f6bdcad7dac3a91a48e",
+    "included_copy": "evidence/E19_no_behavior17_portable_verification.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E20",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\app_tests.xml",
+    "sha256": "566f26d9105a4f2b870a14acc56182ecc3710334cefcd130c903ea94916c8078",
+    "included_copy": "evidence/E20_app_tests.xml",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E21",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\wp1_tests.xml",
+    "sha256": "49f6264f520867a2acd8f088770d0f69476823e129d43c986af7ef472609d762",
+    "included_copy": "evidence/E21_wp1_tests.xml",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E22",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\wp2_historical_tests.xml",
+    "sha256": "291b5440a254ea584515bce53b1e44e1045fa0e95705a5c0cfae841a9fbedd9c",
+    "included_copy": "evidence/E22_wp2_historical_tests.xml",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E23",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\wp3_historical_tests.xml",
+    "sha256": "6c93070b6ab1977672ca2bfd591159ed5b157b506f7324046965135915e1b512",
+    "included_copy": "evidence/E23_wp3_historical_tests.xml",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E24",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\browser_case_parity.json",
+    "sha256": "ff41b93858b58a37b2520be6ae7a05bff1d7df4191ca5ddd8da46aff028b4ce3",
+    "included_copy": "evidence/E24_browser_case_parity.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E25",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\audit\\fresh_verification.json",
+    "sha256": "37ce81d838202f7088c37ecc37c085042e58f78639e4fe827ccc2169336e61de",
+    "included_copy": "evidence/E25_fresh_verification.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E26",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\application\\artifacts\\wp3\\calibrator.json",
+    "sha256": "288c7d5ae9a43e01208e5ce82b3809a151969d260ee767eaf8d25257d60fa0ee",
+    "included_copy": "evidence/E26_calibrator.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E27",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\application\\artifacts\\wp3\\decision_policy.json",
+    "sha256": "a69b7d72f95bc3a2fbe95369649b342a56de59aa24c04e86419329d16ff250b0",
+    "included_copy": "evidence/E27_decision_policy.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E28",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\application\\artifacts\\wp3\\risk_levels.json",
+    "sha256": "2284462fa5a72db13c378fd3942fd9e02897b5837180ec265060bced456b4eb8",
+    "included_copy": "evidence/E28_risk_levels.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  },
+  {
+    "id": "E29",
+    "source_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\application\\audit\\ui\\browser_verification.json",
+    "sha256": "6bd274a528fd6677749832e1a5ab3cfafe3ac4bc25e604ebb4b032e35137c1c2",
+    "included_copy": "evidence/E29_browser_verification.json",
+    "status": "Executed result or frozen artifact; source scope stated in file"
+  }
+]

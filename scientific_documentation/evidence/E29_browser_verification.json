@@ -1,0 +1,312 @@
+{
+  "status": "PASS",
+  "workflows": [
+    "Original wordmark, shell, seven navigation entries, six-card grid and two-panel row preserved",
+    "Empty dashboard with no invented data",
+    "Original raw form with second-precision input and genuine low-risk inference",
+    "Genuine flagged inference and original signed TreeSHAP dialog with keyboard dismissal",
+    "Identical retries and conflicts preserve history",
+    "Form reset clears inputs and prior result",
+    "Guided low-risk and review samples then CSV: all 36 rows accepted, actual frozen-model review flags verified against backend",
+    "Genuine batch CSV export",
+    "Partial batch shows duplicate, invalid and conflicting outcomes separately",
+    "Original upload bytes preserved; malformed UTF-8 rejected",
+    "History next/previous pagination",
+    "Original column sort retained with keyboard support; global sorting works",
+    "History search and decision filtering",
+    "Stale history responses ignored",
+    "Date filter and no-results state",
+    "Original all-history export matches stored count",
+    "API error and retry recovery",
+    "Skeleton loading and stale navigation protection",
+    "Original mobile horizontal navigation remains keyboard-operable",
+    "Reduced-motion support",
+    "Preserved Streamlit single, CSV, SHAP and evaluation workflows"
+  ],
+  "layouts": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Overview",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Analyze transaction",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Batch analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Transaction history",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Risk analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "Model performance",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "page": "About research",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Overview",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Analyze transaction",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Batch analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Transaction history",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Risk analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "Model performance",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "About research",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Overview",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Analyze transaction",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Batch analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Transaction history",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Risk analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "Model performance",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": "About research",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Overview",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Analyze transaction",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Batch analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Transaction history",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Risk analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "Model performance",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "page": "About research",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Overview",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Analyze transaction",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Batch analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Transaction history",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Risk analysis",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "Model performance",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "About research",
+      "horizontal_overflow": false,
+      "form_labels": "PASS"
+    }
+  ],
+  "errors": [],
+  "foundation": "Avisa WP4 frontend / verified baseline",
+  "navigation": [
+    "Overview",
+    "Analyze transaction",
+    "Batch analysis",
+    "Transaction history",
+    "Risk analysis",
+    "Model performance",
+    "About research"
+  ],
+  "browser": "159.0.4402.55",
+  "guided_batch_summary": "Batch complete\n\n36 succeeded / 36 rows. 12 identical retries reused stored results.",
+  "screenshots": [
+    "about_research_desktop.png",
+    "about_research_mobile.png",
+    "analyzer_low.png",
+    "analyzer_review.png",
+    "analyze_transaction_desktop.png",
+    "analyze_transaction_mobile.png",
+    "batch_analysis_desktop.png",
+    "batch_analysis_mobile.png",
+    "batch_complete.png",
+    "batch_partial.png",
+    "error_recovery.png",
+    "history_filtered.png",
+    "loading.png",
+    "local_shap.png",
+    "model_performance_desktop.png",
+    "model_performance_mobile.png",
+    "overview_desktop.png",
+    "overview_empty.png",
+    "overview_mobile.png",
+    "risk_analysis_desktop.png",
+    "risk_analysis_mobile.png",
+    "streamlit.png",
+    "transaction_history_desktop.png",
+    "transaction_history_mobile.png"
+  ]
+}

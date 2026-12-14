@@ -1,0 +1,27 @@
+report_number,file,caption,section
+1,figures/dataset_split.png,"Unchanged descriptive counts from the canonical WP1 snapshot; these are populations, not model scores.",3 Dataset provenance and verified populations
+2,figures/eda_class_distribution.png,Prepared Train class distribution; vertical scale is logarithmic. Source: previously verified WP1 aggregate.,4 Data quality and exploratory evidence
+3,figures/eda_amount_distribution.png,"Actual prepared Train amount distributions, normalized within class. Logarithmic amount axis; dataset units do not establish financial-loss savings.",4 Data quality and exploratory evidence
+4,figures/eda_hourly_fraud.png,Prepared Train positive-label prevalence by hour; no automatic timezone conversion is inferred.,5 Temporal category and geographic patterns
+5,figures/eda_category_fraud.png,Prepared Train category prevalence; denominators and original aggregate evidence remain available in the prior source package.,5 Temporal category and geographic patterns
+6,figures/eda_behavior_geography.png,"Full observed prior-24-hour count range and registered-location distance distributions. Associations are descriptive, not isolated feature effects.",9 Causal construction and missing context
+7,diagrams/offline_research.png,All four candidates share stopping membership and four later chronological calibration/selection roles. No calibrator refit follows method selection.,10 Chronological research and selection protocol
+8,figures/innovation_comparison.png,Corrected Base17 versus Full31 states on the same final Validation third. Conditions differing only by threshold reuse the same fitted predictions.,12 Corrected R06 innovation experiments
+9,figures/ablation_comparison.png,"Valid Full31, NoGeo22, NoTemporal29 and corrected NoBehavior17. Earlier 19-feature results are excluded.",13 Corrected R07 feature ablations
+10,diagrams/calibration_policy.png,"Raw p, saved calibration and backend decision q >= threshold are separate steps. TreeSHAP does not decompose the calibrated probability.",15 Calibration and frozen decision policy
+11,figures/operational_comparison.png,Candidate policies on the same later development population. The recall target is shown rather than silently treated as met.,16 Paired uncertainty and temporal robustness
+12,figures/historical_test_pr.png,Frozen NoGeo precision-recall curve; historical Test AP is 0.9370433883.,18 Precision recall and ROC curves
+13,figures/historical_test_roc.png,Frozen NoGeo ROC curve; ROC-AUC is 0.9989139095.,18 Precision recall and ROC curves
+14,figures/historical_test_calibration.png,Observed historical Test reliability of raw and Platt-calibrated selected-model scores; ten uniform bins do not establish bank calibration.,19 Calibration cost and review capacity
+15,figures/cost_threshold.png,Actual threshold-selection development cost curve. The frozen cutoff was selected before Test.,19 Calibration cost and review capacity
+16,figures/shap_importance.png,Leading ten population-weighted mean absolute raw-margin contributions; no raw customer values or identifiers are displayed.,21 Global exact TreeSHAP evidence
+17,figures/shap_beeswarm.png,Actual signed contributions for the illustrative stratified sample. Unweighted points are not a population density estimate.,21 Global exact TreeSHAP evidence
+18,figures/waterfall_TP.png,True-positive illustration from the actual selected booster; all remaining features are aggregated explicitly.,22 Representative correct predictions
+19,figures/waterfall_TN.png,"True-negative illustration; contributions reconstruct raw margin, not calibrated probability.",22 Representative correct predictions
+20,figures/waterfall_FP.png,Genuine false-positive example; model risk evidence is not evidence of wrongdoing.,23 Representative errors and model limits
+21,figures/waterfall_FN.png,Genuine false-negative example; uncertainty and missed fraud remain despite improved aggregate recall.,23 Representative errors and model limits
+22,diagrams/overall_architecture.png,"Preserved frontend and companion share the actual selected model, saved calibration and SQLite service.",25 Application architecture and live inference
+23,diagrams/live_inference.png,"Raw validation and causal context precede 31-feature engineering, then explicit selection of 22 fitted inputs.",25 Application architecture and live inference
+24,diagrams/database_history.png,Identical retries require matching validated content and the current model identity. Earlier-release histories require a separate workspace or explicit migration; no history is deleted.,26 History persistence and explanation integration
+25,diagrams/explainability_flow.png,Stored feature snapshots are selected in the actual final model order before exact TreeSHAP.,26 History persistence and explanation integration
+26,diagrams/frontend_backend.png,Presentation adapters expose saved current results; both interfaces use the same backend and authoritative risk policy.,26 History persistence and explanation integration

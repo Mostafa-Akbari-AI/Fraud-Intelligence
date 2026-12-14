@@ -1,0 +1,14 @@
+{
+  "boundaries": [
+    0.04278836002793244,
+    0.08557672005586488,
+    0.5427883600279324
+  ],
+  "levels": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ],
+  "units": "calibrated probability; descriptive review bands, not confirmed labels"
+}

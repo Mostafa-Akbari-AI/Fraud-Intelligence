@@ -1,0 +1,87 @@
+{
+  "version": "WP3.1",
+  "cost": "8*FN+FP",
+  "cost_units": "hypothetical",
+  "recall_target": 0.9,
+  "threshold_rule": "Among unique score cutoffs satisfying recall >= .90 on threshold_selection, minimize 8FN+FP; ties prefer higher threshold; operator >=",
+  "calibration_rule": "Fit identity/Platt/isotonic on calibration_fit; select smallest Brier on calibration_selection, ties identity then Platt then isotonic; no refit",
+  "candidate_rule": "Among candidates with recall >= .90 on candidate_selection, minimize cost; tie fewer features, then greater AP. If none meets target, report failure of target and prefer highest recall, then minimum cost; no selection-population threshold retuning.",
+  "uncertainty": "Paired seven-day moving-block bootstrap, 500 replicates, seed 42, percentile 95% intervals; descriptive four chronological selection slices; a single historical development population does not establish universal superiority.",
+  "candidates": [
+    "Full",
+    "NoGeo",
+    "NoTemporal",
+    "NoBehavior"
+  ],
+  "roles": {
+    "stopping": {
+      "rows": 86445,
+      "positive_labels": 485,
+      "first": "2020-03-06 07:16:43",
+      "last": "2020-04-13 03:26:17",
+      "index_sha256": "200a874464f3e0319d7d7b3326048068cf50b654a32aaa9a7ff2d377527c38fd"
+    },
+    "calibration_fit": {
+      "rows": 43223,
+      "positive_labels": 221,
+      "first": "2020-04-13 03:27:27",
+      "last": "2020-05-02 11:09:29",
+      "index_sha256": "6c884165b4c2eb80da59d7f512413dfb49765aa61e490b87731d225763235f38"
+    },
+    "calibration_selection": {
+      "rows": 43223,
+      "positive_labels": 315,
+      "first": "2020-05-02 11:10:22",
+      "last": "2020-05-20 23:13:48",
+      "index_sha256": "1b903dc12acd6bde4ea4908364dad6c0213edfe08a9b9aec3ce529249667b517"
+    },
+    "threshold_selection": {
+      "rows": 43222,
+      "positive_labels": 244,
+      "first": "2020-05-20 23:15:07",
+      "last": "2020-06-06 03:04:42",
+      "index_sha256": "53ba65549ea117947eac3290380d3e813dad7e1941204b2144c8163ad3cbc06d"
+    },
+    "candidate_selection": {
+      "rows": 43222,
+      "positive_labels": 273,
+      "first": "2020-06-06 03:06:18",
+      "last": "2020-06-21 12:13:37",
+      "index_sha256": "ba46f20b5cf6cd4087bbea2ae0c40fbb8374384c3ca55c2bd8897ebcfbb77ef4"
+    },
+    "r07_threshold": {
+      "rows": 86445,
+      "positive_labels": 536,
+      "first": "2020-04-13 03:27:27",
+      "last": "2020-05-20 23:13:34",
+      "index_sha256": "009c8aa37e0f7ead9caa6401de945753fa68c7c2228a6ce66b6c254cfb743555"
+    },
+    "r07_evaluation": {
+      "rows": 86445,
+      "positive_labels": 517,
+      "first": "2020-05-20 23:13:48",
+      "last": "2020-06-21 12:13:37",
+      "index_sha256": "d86029bdc70393ed31956c2d5f48ff1b6812eb27fd16fcdb739ba41abaf9b022"
+    }
+  },
+  "historical_qualifications": "Hyperparameters previously used broader Validation; development and historical Test previously observed; no pristine external holdout claim.",
+  "historical_test_not_used_for_selection": true,
+  "params": {
+    "n_estimators": 900,
+    "learning_rate": 0.02325951592241212,
+    "max_depth": 7,
+    "min_child_weight": 6,
+    "subsample": 0.6739417822102108,
+    "colsample_bytree": 0.9878338511058234,
+    "reg_alpha": 0.7510418138777541,
+    "reg_lambda": 5.727904470799623,
+    "gamma": 4.474136752138244,
+    "scale_pos_weight": 172.8170241286863,
+    "random_state": 42,
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "early_stopping_rounds": 60,
+    "tree_method": "hist",
+    "n_jobs": 4
+  }
+}

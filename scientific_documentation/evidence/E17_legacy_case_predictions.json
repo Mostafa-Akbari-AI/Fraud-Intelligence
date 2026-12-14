@@ -1,0 +1,212 @@
+{
+  "cases": [
+    {
+      "case": 1,
+      "user_reported_percent": 1.74,
+      "user_reported_risk": "Low",
+      "user_reported_decision": "Below threshold",
+      "dataset_label": 1,
+      "offline_complete": {
+        "raw_probability": 0.9999467134475708,
+        "calibrated_probability": 0.9994385933524855,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 0.0
+      },
+      "canonical_cold": {
+        "raw_probability": 0.22113581001758575,
+        "calibrated_probability": 0.017005960297672696,
+        "risk_level": "Low",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 4.76837158203125e-07
+      },
+      "rounded_card_with_group_history": {
+        "raw_probability": 0.9990648627281189,
+        "calibrated_probability": 0.989059655001881,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 6.198883056640625e-06
+      },
+      "scientific_literal_api_status": 422,
+      "expanded_rounded_card_api_status": 201,
+      "canonical_api_percent": 1.7005960297672695,
+      "canonical_cold_matches_reported_rounded_percent": false,
+      "evidence_limit": "Original API payload/card digits and original DB/history not provided. UI values are user-provided transcription; reconstructions are separately labelled."
+    },
+    {
+      "case": 2,
+      "user_reported_percent": 10.85,
+      "user_reported_risk": "Medium",
+      "user_reported_decision": "Below threshold",
+      "dataset_label": 1,
+      "offline_complete": {
+        "raw_probability": 0.4322030246257782,
+        "calibrated_probability": 0.04602244897030246,
+        "risk_level": "Low",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 2.9802322387695312e-08
+      },
+      "canonical_cold": {
+        "raw_probability": 0.6377712488174438,
+        "calibrated_probability": 0.10344777191522461,
+        "risk_level": "Medium",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 1.7881393432617188e-07
+      },
+      "rounded_card_with_group_history": {
+        "raw_probability": 0.6755387783050537,
+        "calibrated_probability": 0.12076963482500816,
+        "risk_level": "Medium",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 8.344650268554688e-07
+      },
+      "scientific_literal_api_status": 422,
+      "expanded_rounded_card_api_status": 201,
+      "canonical_api_percent": 10.34477719152246,
+      "canonical_cold_matches_reported_rounded_percent": false,
+      "evidence_limit": "Original API payload/card digits and original DB/history not provided. UI values are user-provided transcription; reconstructions are separately labelled."
+    },
+    {
+      "case": 3,
+      "user_reported_percent": 3.04,
+      "user_reported_risk": "Low",
+      "user_reported_decision": "Below threshold",
+      "dataset_label": 1,
+      "offline_complete": {
+        "raw_probability": 0.9993687272071838,
+        "calibrated_probability": 0.9927049899865228,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 0.0
+      },
+      "canonical_cold": {
+        "raw_probability": 0.33457937836647034,
+        "calibrated_probability": 0.030391536744862658,
+        "risk_level": "Low",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 5.960464477539062e-07
+      },
+      "rounded_card_with_group_history": {
+        "raw_probability": 0.9995741248130798,
+        "calibrated_probability": 0.9951443654399292,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 5.245208740234375e-06
+      },
+      "scientific_literal_api_status": 422,
+      "expanded_rounded_card_api_status": 201,
+      "canonical_api_percent": 3.0391536744862657,
+      "canonical_cold_matches_reported_rounded_percent": true,
+      "evidence_limit": "Original API payload/card digits and original DB/history not provided. UI values are user-provided transcription; reconstructions are separately labelled."
+    },
+    {
+      "case": 4,
+      "user_reported_percent": 4.16,
+      "user_reported_risk": "Low",
+      "user_reported_decision": "Below threshold",
+      "dataset_label": 1,
+      "offline_complete": {
+        "raw_probability": 0.9971991777420044,
+        "calibrated_probability": 0.9664833749409839,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 5.245208740234375e-06
+      },
+      "canonical_cold": {
+        "raw_probability": 0.40760818123817444,
+        "calibrated_probability": 0.041625219691564026,
+        "risk_level": "Low",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 1.5497207641601562e-06
+      },
+      "rounded_card_with_group_history": {
+        "raw_probability": 0.9568055272102356,
+        "calibrated_probability": 0.6162586050776063,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 2.384185791015625e-06
+      },
+      "scientific_literal_api_status": 422,
+      "expanded_rounded_card_api_status": 201,
+      "canonical_api_percent": 4.162521969156403,
+      "canonical_cold_matches_reported_rounded_percent": true,
+      "evidence_limit": "Original API payload/card digits and original DB/history not provided. UI values are user-provided transcription; reconstructions are separately labelled."
+    },
+    {
+      "case": 5,
+      "user_reported_percent": 0.03,
+      "user_reported_risk": "Low",
+      "user_reported_decision": "Below threshold",
+      "dataset_label": 1,
+      "offline_complete": {
+        "raw_probability": 0.9993300437927246,
+        "calibrated_probability": 0.9922428751597242,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 2.384185791015625e-06
+      },
+      "canonical_cold": {
+        "raw_probability": 0.005785927176475525,
+        "calibrated_probability": 0.00030357858193937287,
+        "risk_level": "Low",
+        "predicted_class": 0,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 7.152557373046875e-06
+      },
+      "rounded_card_with_group_history": {
+        "raw_probability": 0.9986366629600525,
+        "calibrated_probability": 0.9838859199109897,
+        "risk_level": "Critical",
+        "predicted_class": 1,
+        "threshold": 0.1661321229145186,
+        "shap_additivity_error": 1.1444091796875e-05
+      },
+      "scientific_literal_api_status": 422,
+      "expanded_rounded_card_api_status": 201,
+      "canonical_api_percent": 0.030357858193937288,
+      "canonical_cold_matches_reported_rounded_percent": true,
+      "evidence_limit": "Original API payload/card digits and original DB/history not provided. UI values are user-provided transcription; reconstructions are separately labelled."
+    }
+  ],
+  "five_only_chronological_batch": [
+    {
+      "transaction_id": "e9989706afb4b7b0b346fd8b69fe6146",
+      "calibrated_probability": 0.01736179757194218,
+      "risk_level": "Low"
+    },
+    {
+      "transaction_id": "f81258ae7af8711cb75156ca356015ed",
+      "calibrated_probability": 0.10344777191522461,
+      "risk_level": "Medium"
+    },
+    {
+      "transaction_id": "6736d580fbae1911b7f3117b1daedbc7",
+      "calibrated_probability": 0.030391536744862658,
+      "risk_level": "Low"
+    },
+    {
+      "transaction_id": "c2a4a1fc199b9e710c6959b9d2f7a4f1",
+      "calibrated_probability": 0.041625219691564026,
+      "risk_level": "Low"
+    },
+    {
+      "transaction_id": "562c70063fd7a6e9f17835c941379742",
+      "calibrated_probability": 0.00030357858193937287,
+      "risk_level": "Low"
+    }
+  ],
+  "selection_use": "Engineering diagnosis only; outputs are not used in candidate/calibration/threshold selection."
+}

@@ -1,0 +1,30 @@
+id,title,png,svg,pdf,source,dpi
+historical_test_pr,Precision curve,figures/historical_test_pr.png,figures/historical_test_pr.svg,figures/historical_test_pr.pdf,WP3.1 saved outputs,300
+historical_test_roc,True positive rate curve,figures/historical_test_roc.png,figures/historical_test_roc.svg,figures/historical_test_roc.pdf,WP3.1 saved outputs,300
+historical_test_confusion,Historical Test confusion matrix,figures/historical_test_confusion.png,figures/historical_test_confusion.svg,figures/historical_test_confusion.pdf,WP3.1 saved outputs,300
+historical_test_calibration,Test reliability,figures/historical_test_calibration.png,figures/historical_test_calibration.svg,figures/historical_test_calibration.pdf,WP3.1 saved outputs,300
+cost_threshold,Development cost threshold curve,figures/cost_threshold.png,figures/cost_threshold.svg,figures/cost_threshold.pdf,WP3.1 saved outputs,300
+ablation_comparison,Corrected R07 | final Validation third,figures/ablation_comparison.png,figures/ablation_comparison.svg,figures/ablation_comparison.pdf,Corrected saved R06/R07 output tables; raw-score policies,300
+innovation_comparison,Corrected R06 | final Validation third,figures/innovation_comparison.png,figures/innovation_comparison.svg,figures/innovation_comparison.pdf,Corrected saved R06/R07 output tables; raw-score policies,300
+alert_budget,Development review budgets,figures/alert_budget.png,figures/alert_budget.svg,figures/alert_budget.pdf,WP3.1 saved outputs,300
+shap_importance,Selected NoGeo global TreeSHAP,figures/shap_importance.png,figures/shap_importance.svg,figures/shap_importance.pdf,Genuine 120-row outcome-stratified sample; population weights,300
+shap_beeswarm,Selected NoGeo TreeSHAP sample,figures/shap_beeswarm.png,figures/shap_beeswarm.svg,figures/shap_beeswarm.pdf,WP3.1 saved outputs,300
+waterfall_TP,Genuine TP explanation,figures/waterfall_TP.png,figures/waterfall_TP.svg,figures/waterfall_TP.pdf,WP3.1 saved outputs,300
+waterfall_TN,Genuine TN explanation,figures/waterfall_TN.png,figures/waterfall_TN.svg,figures/waterfall_TN.pdf,WP3.1 saved outputs,300
+waterfall_FP,Genuine FP explanation,figures/waterfall_FP.png,figures/waterfall_FP.svg,figures/waterfall_FP.pdf,WP3.1 saved outputs,300
+waterfall_FN,Genuine FN explanation,figures/waterfall_FN.png,figures/waterfall_FN.svg,figures/waterfall_FN.pdf,WP3.1 saved outputs,300
+operational_comparison,Operational candidate comparison,figures/operational_comparison.png,figures/operational_comparison.svg,figures/operational_comparison.pdf,WP3.1 saved outputs,300
+eda_class_distribution,eda class distribution,figures/eda_class_distribution.png,figures/eda_class_distribution.svg,figures/eda_class_distribution.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_amount_distribution,eda amount distribution,figures/eda_amount_distribution.png,figures/eda_amount_distribution.svg,figures/eda_amount_distribution.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_hourly_fraud,eda hourly fraud,figures/eda_hourly_fraud.png,figures/eda_hourly_fraud.svg,figures/eda_hourly_fraud.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_category_fraud,eda category fraud,figures/eda_category_fraud.png,figures/eda_category_fraud.svg,figures/eda_category_fraud.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_behavior_geography,eda behavior geography,figures/eda_behavior_geography.png,figures/eda_behavior_geography.svg,figures/eda_behavior_geography.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+dataset_split,dataset split,figures/dataset_split.png,figures/dataset_split.svg,figures/dataset_split.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+overall_architecture,overall architecture,diagrams/overall_architecture.png,diagrams/overall_architecture.svg,diagrams/overall_architecture.pdf,Verified WP3.1 implementation and chronological protocol,300
+offline_research,offline research,diagrams/offline_research.png,diagrams/offline_research.svg,diagrams/offline_research.pdf,Verified WP3.1 implementation and chronological protocol,300
+live_inference,live inference,diagrams/live_inference.png,diagrams/live_inference.svg,diagrams/live_inference.pdf,Verified WP3.1 implementation and chronological protocol,300
+calibration_policy,calibration policy,diagrams/calibration_policy.png,diagrams/calibration_policy.svg,diagrams/calibration_policy.pdf,Verified WP3.1 implementation and chronological protocol,300
+database_history,database history,diagrams/database_history.png,diagrams/database_history.svg,diagrams/database_history.pdf,Verified WP3.1 implementation and chronological protocol,300
+explainability_flow,explainability flow,diagrams/explainability_flow.png,diagrams/explainability_flow.svg,diagrams/explainability_flow.pdf,Verified WP3.1 implementation and chronological protocol,300
+frontend_backend,frontend backend,diagrams/frontend_backend.png,diagrams/frontend_backend.svg,diagrams/frontend_backend.pdf,Verified WP3.1 implementation and chronological protocol,300
+development_calibration_methods,NoGeo three-method development reliability,figures/development_calibration_methods.png,figures/development_calibration_methods.svg,figures/development_calibration_methods.pdf,Saved NoGeo calibration candidates and identical method-selection43223 development rows; no fitting,300
