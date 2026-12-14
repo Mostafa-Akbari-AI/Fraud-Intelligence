@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "feature_rows": 31,
+  "task_rows": 28,
+  "ready": 22,
+  "conditional": 6,
+  "recalculation_test": "PASS; changed D01 status then restored; totals updated 22/6 to 21/7 and back",
+  "rendered_ranges": 5
+}

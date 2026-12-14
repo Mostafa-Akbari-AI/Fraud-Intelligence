@@ -1,0 +1,709 @@
+{
+  "files": [
+    {
+      "file": "diagrams/calibration_policy.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 36,
+          "first": "Raw probability p\nfrom frozen NoGeo\nClip then logit\nuse fitted coefficients\nPlatt calibrated q\nno on",
+          "last": "ients\nPlatt calibrated q\nno online fitting\nq >= frozen threshold\n0.085576720055864877\nRisk band uses q\nscore is 100 q\nReview recommendation\nnot confirmed fraud\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/database_history.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 39,
+          "first": "Canonical input ID\nand validated content\nCheck identity and\nmodel version on retry\nStrict chronology",
+          "last": "ontext filtering\nCompute and store\nactual feature snapshot\nCommit successful row\npartial batch errors explicit\nHistory filters and export\nno automatic deletion\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/explainability_flow.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 37,
+          "first": "Stored engineered\n31-feature snapshot\nSelect actual fitted\n22 NoGeo feature inputs\nSaved sparse tran",
+          "last": "er TreeSHAP\nAggregate one-hot columns\nto actual input features\nVerify additive sum\nin raw-margin space\nOriginal explanation dialog\nno probability decomposition\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/frontend_backend.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 35,
+          "first": "Original seven-view\nfrontend and wordmark\nShared API metadata\nand backend decisions\nSelected model a",
+          "last": "and\nversioned risk policy\nSQLite results and\nhistory-context warnings\nSaved corrected science\nand actual chart assets\nStreamlit companion\nuses the same backend\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/live_inference.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 43,
+          "first": "Validate 17 raw fields\npreserve identifier digits\nUse strictly earlier\nprovided or local context\nDer",
+          "last": "s\nreport missing context\nSelect 22 fitted inputs\napply saved preprocessing\nNoGeo raw score\nthen saved Platt once\nBackend threshold and\nrisk band returned to UI\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/offline_research.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 38,
+          "first": "Train population\nfit only affected model\nValidation first third\nshared early stopping\nNext chronolog",
+          "last": "ck\nfit calibration candidates\nNext block select\nminimum Brier method\nNext block select\nrecall constrained cost\nFinal block select model\nthen freeze before Test\n"
+        }
+      ]
+    },
+    {
+      "file": "diagrams/overall_architecture.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 36,
+          "first": "Preserved web UI\nand Streamlit\nFastAPI and shared\ntransaction service\nWP1 causal pipeline\n31 enginee",
+          "last": "1 engineered inputs\nSelect 22 NoGeo inputs\nand saved preprocessing\nFrozen NoGeo booster\nPlatt and decision policy\nSQLite assessment and\nexact TreeSHAP evidence\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/ablation_comparison.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 32,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nAverage precision\nNoBehavior\nNoTemporal\nNoGeo\nFull\n0\n200\n400\n600\nHypothetica",
+          "last": "ge precision\nNoBehavior\nNoTemporal\nNoGeo\nFull\n0\n200\n400\n600\nHypothetical cost 8 FN + FP\nNoBehavior\nNoTemporal\nNoGeo\nFull\nCorrected R07 | final Validation third\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/alert_budget.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 19,
+          "first": "1\n2\n3\n4\n5\nInspected population (%)\n0.80\n0.85\n0.90\n0.95\nCaptured fraud-label fraction\nDevelopment can",
+          "last": "1\n2\n3\n4\n5\nInspected population (%)\n0.80\n0.85\n0.90\n0.95\nCaptured fraud-label fraction\nDevelopment candidate-selection review budgets\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/cost_threshold.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 25,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nCalibrated probability threshold\n0\n10000\n20000\n30000\n40000\nHypothetical cost",
+          "last": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nCalibrated probability threshold\n0\n10000\n20000\n30000\n40000\nHypothetical cost 8 FN + FP\nDevelopment threshold selection\nFrozen threshold\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/dataset_split.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 14,
+          "first": "0\n200000\n400000\n600000\n800000\n1000000\nTransactions\nHistorical Test\nValidation\nTrain\nChronological da",
+          "last": "0\n200000\n400000\n600000\n800000\n1000000\nTransactions\nHistorical Test\nValidation\nTrain\nChronological dataset populations\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/development_calibration_methods.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 26,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nMean predicted probability\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nObserved positive fractio",
+          "last": "\n0.8\n1.0\nMean predicted probability\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nObserved positive fraction\nNoGeo | calibration method-selection development\nidentity\nplatt\nisotonic\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/eda_amount_distribution.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 29,
+          "first": "100\n101\n102\n103\n104\nTransaction amount in dataset units (log scale)\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\nFr",
+          "last": "Transaction amount in dataset units (log scale)\n0.00\n0.05\n0.10\n0.15\n0.20\n0.25\nFraction within class per bin\nPrepared Train amount distribution\nLegitimate\nFraud\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/eda_behavior_geography.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 49,
+          "first": "0\n5\n10\n15\n20\n25\n30\n35\nPrior same-card transactions in 24 h\n0.00\n0.02\n0.04\n0.06\n0.08\n0.10\n0.12\n0.14\n0",
+          "last": "6\nFraction within class\n0\n25\n50\n75\n100\n125\n150\nRegistered location to merchant distance (km)\n0.000\n0.002\n0.004\n0.006\n0.008\n0.010\n0.012\nDensity\nLegitimate\nFraud\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/eda_category_fraud.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 30,
+          "first": "0.00\n0.25\n0.50\n0.75\n1.00\n1.25\n1.50\n1.75\nFraud label rate (%)\nhealth_fitness\nhome\nfood_dining\nkids_pe",
+          "last": "ds_pets\npersonal_care\nentertainment\ntravel\nmisc_pos\ngrocery_net\ngas_transport\nshopping_pos\ngrocery_pos\nmisc_net\nshopping_net\nPrepared Train merchant categories\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/eda_class_distribution.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 15,
+          "first": "Legitimate\nFraud\n103\n104\n105\n106\nTransactions (log scale)\n1,031,372\n5,968\nPrepared Train class distr",
+          "last": "Legitimate\nFraud\n103\n104\n105\n106\nTransactions (log scale)\n1,031,372\n5,968\nPrepared Train class distribution\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/eda_hourly_fraud.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 28,
+          "first": "0\n3\n6\n9\n12\n15\n18\n21\nTransaction hour in dataset wall-clock time\n0.0\n0.5\n1.0\n1.5\n2.0\n2.5\nFraud label ",
+          "last": "0\n3\n6\n9\n12\n15\n18\n21\nTransaction hour in dataset wall-clock time\n0.0\n0.5\n1.0\n1.5\n2.0\n2.5\nFraud label rate (%)\nPrepared Train temporal pattern\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/historical_test_calibration.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 25,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nMean predicted probability\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nObserved positive fractio",
+          "last": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nMean predicted probability\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nObserved positive fraction\nFrozen NoGeo | Test calibration\nRaw\nplatt\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/historical_test_confusion.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 30,
+          "first": "Legitimate\nFraud\nPredicted class at frozen threshold\nLegitimate\nFraud\nBenchmark label\n553,003\n571\n19",
+          "last": "ozen threshold\nLegitimate\nFraud\nBenchmark label\n553,003\n571\n193\n1,952\nColor uses log(1 + count); labels are actual counts.\nFrozen NoGeo policy | Test confusion\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/historical_test_pr.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 20,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nRecall\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nPrecision\nXGBoost NoGeo | historically observ",
+          "last": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nRecall\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nPrecision\nXGBoost NoGeo | historically observed Test\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/historical_test_roc.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 24,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nFalse positive rate\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nTrue positive rate\nXGBoost NoGeo",
+          "last": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nFalse positive rate\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nTrue positive rate\nXGBoost NoGeo | historically observed Test\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/innovation_comparison.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 47,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nAverage precision\nBase17 cost selected\nBase17 fixed 0.5\nFull31 cost selected",
+          "last": "d 0.5\n0\n500\n1000\nHypothetical cost 8 FN + FP\nBase17 cost selected\nBase17 fixed 0.5\nFull31 cost selected\nFull31 fixed 0.5\nCorrected R06 | final Validation third\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/operational_comparison.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 35,
+          "first": "0.0\n0.2\n0.4\n0.6\n0.8\n1.0\nRecall on candidate selection\nNoBehavior\nNoTemporal\nNoGeo\nFull\nTarget\n0\n100\n",
+          "last": "Geo\nFull\nTarget\n0\n100\n200\n300\n400\n500\n600\nHypothetical cost\nNoBehavior\nNoTemporal\nNoGeo\nFull\nOperational candidate selection | identical development population\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/shap_beeswarm.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 21,
+          "first": "4\n2\n0\n2\n4\nSigned raw-margin contribution; unweighted sample points\ntx_count_prev_7d\namt_count_prev_3",
+          "last": "eighted sample points\ntx_count_prev_7d\namt_count_prev_30d\nage\nseconds_since_previous\namt_mean_prev_30d\namt_std_prev_30d\nhour\namt_to_category_ratio\ncategory\namt\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/shap_importance.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 21,
+          "first": "0.0\n0.5\n1.0\n1.5\n2.0\n2.5\nPopulation-weighted mean absolute raw-margin contribution\ntx_count_prev_7d\na",
+          "last": "w-margin contribution\ntx_count_prev_7d\namt_count_prev_30d\nage\nseconds_since_previous\namt_mean_prev_30d\namt_std_prev_30d\nhour\namt_to_category_ratio\ncategory\namt\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/waterfall_FN.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 27,
+          "first": "1.5\n1.0\n0.5\n0.0\n0.5\nCumulative raw XGBoost margin\nhour\namt_mean_prev_30d\namt_to_category_ratio\ntx_co",
+          "last": "_category_ratio\ntx_count_prev_7d\namt\ntx_count_prev_24h\njob\ncategory\namt_deviation_prev_30d\namt_to_job_ratio\nAll remaining features\nBase margin\nFinal raw margin\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/waterfall_FP.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 28,
+          "first": "1\n2\n3\n4\n5\n6\nCumulative raw XGBoost margin\namt\namt_to_category_ratio\ntx_count_prev_24h\nseconds_since_",
+          "last": "nt_prev_24h\nseconds_since_previous\ncategory\nhour\namt_std_prev_30d\namt_to_job_ratio\namt_mean_prev_30d\ngender\nAll remaining features\nBase margin\nFinal raw margin\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/waterfall_TN.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 28,
+          "first": "10\n8\n6\n4\n2\n0\nCumulative raw XGBoost margin\ncategory\namt\nhour\namt_to_category_ratio\namt_std_prev_30d\n",
+          "last": "ev_30d\namt_mean_prev_30d\ntx_count_prev_24h\namt_deviation_prev_30d\namount_vs_card_median\namt_zscore_prev_30d\nAll remaining features\nBase margin\nFinal raw margin\n"
+        }
+      ]
+    },
+    {
+      "file": "figures/waterfall_TP.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 31,
+          "first": "1\n2\n3\n4\n5\n6\n7\n8\n9\nCumulative raw XGBoost margin\namt\ncategory\namt_to_category_ratio\namt_mean_prev_30d",
+          "last": "x_count_prev_24h\nhour\nseconds_since_previous\namt_median_prev_30d\namt_zscore_prev_30d\namt_deviation_prev_30d\nAll remaining features\nBase margin\nFinal raw margin\n"
+        }
+      ]
+    },
+    {
+      "file": "Fraud_Intelligence_Executive_Summary.pdf",
+      "pages": 3,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 389,
+          "first": "Fraud Intelligence WP3.1 v2 | 13 December 2026\n1\nFraud Intelligence\nExecutive summary | WP3.1 correc",
+          "last": " prepared files are fingerprinted, but the upstream revision,\ngenerator seed, raw CSV hashes and independently confirmed downstream licence remain unavailable.\n"
+        },
+        {
+          "page": 2,
+          "words": 365,
+          "first": "Fraud Intelligence WP3.1 v2 | 13 December 2026\n2\nControlled experiments and defensible selection\nMos",
+          "last": "m observed additivity error is 1.14440918e-05.\nActual selected-booster raw-margin contributions. SHAP is not causal and does not add to calibrated probability.\n"
+        },
+        {
+          "page": 3,
+          "words": 438,
+          "first": "Fraud Intelligence WP3.1 v2 | 13 December 2026\n3\nFive reported transactions and integration\nAll five",
+          "last": "ant\nunderstanding/disclosures and current organizer requirements remain external review conditions. No public\npublishing, deployment, slides or video occurred.\n"
+        }
+      ]
+    },
+    {
+      "file": "Fraud_Intelligence_Final_Model_Selection_Report.pdf",
+      "pages": 18,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 125,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n1 / 18 \nFraud Intelligence \n",
+          "last": "ed runtime. Original sources/releases and Avisa\u2019s frontend \nfoundation are preserved. No public publishing, deployment, slides or video production occurred. \n \n"
+        },
+        {
+          "page": 2,
+          "words": 149,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n2 / 18 \nContents \n1 Abstract",
+          "last": " and \npopulations are recorded in SCIENTIFIC_CLAIMS_REGISTRY.csv. External literature is cited numerically \nand listed in the references and references.bib. \n \n"
+        },
+        {
+          "page": 3,
+          "words": 302,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n3 / 18 \n1 Abstract and corre",
+          "last": "\nKeywords: synthetic transaction fraud; causal feature history; corrected ablation; XGBoost; calibration; cost-\nsensitive review; TreeSHAP; reproducibility. \n \n"
+        },
+        {
+          "page": 4,
+          "words": 185,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n4 / 18 \n8 Behavioral definit",
+          "last": "chives. They are not active registry entries or official current R06/R07 competitors. Existing \nnumerical results were not relabelled as a 17-feature study. \n \n"
+        },
+        {
+          "page": 5,
+          "words": 194,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n5 / 18 \n10 Chronological res",
+          "last": "-selection/calibration/threshold \nprogram. Full selected-model Test evaluation followed freezing. This is not a claim of pristine prospective \nindependence. \n \n"
+        },
+        {
+          "page": 6,
+          "words": 201,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n6 / 18 \n11 Models preprocess",
+          "last": "y handling are preserved exactly as fitted. Native and portable Validation/Test predictions \nagree exactly; numerical parity is not classification accuracy. \n \n"
+        },
+        {
+          "page": 7,
+          "words": 188,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n7 / 18 \n12 Corrected R06 inn",
+          "last": " of established methods, \nnot invention of boosting, Platt scaling or SHAP. Costs are hypothetical error units; no verified financial \nsavings are asserted. \n \n"
+        },
+        {
+          "page": 8,
+          "words": 167,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n8 / 18 \n13 Corrected R07 fea",
+          "last": "lated causal effect for each feature. NoGeo best iteration 899 reaches the shared 900-estimator limit; \nconvergence beyond that budget was not investigated. \n \n"
+        },
+        {
+          "page": 9,
+          "words": 284,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n9 / 18 \n14 Operational model",
+          "last": "g were frozen before full selected-model \nHistorical Test evaluation. Test results and the five manually reported cases did not drive a switch or \nretuning. \n \n"
+        },
+        {
+          "page": 10,
+          "words": 215,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n10 / 18 \n15 Calibration and ",
+          "last": "transactions. Calibration is applied exactly once, with positive class \n1. NoGeo uses its own fitted calibrator and threshold, not the previous Full policy. \n \n"
+        },
+        {
+          "page": 11,
+          "words": 193,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n11 / 18 \n16 Paired uncertain",
+          "last": "ictions on \nhistorical temporal blocks; it does not include uncertainty from the full training/search process or establish \nfuture distributional stability. \n \n"
+        },
+        {
+          "page": 12,
+          "words": 170,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n12 / 18 \n17 Frozen historica",
+          "last": "\navailable in the supplied artifacts. Test recall exceeds 90% here, but the later development selection target \nwas not met and no future guarantee follows. \n \n"
+        },
+        {
+          "page": 13,
+          "words": 235,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n13 / 18 \n20 Comparison with ",
+          "last": "ction volume while keeping calendar-block \nexposure paired; these are descriptive historical uncertainty intervals, not a prospective performance \nwarranty. \n \n"
+        },
+        {
+          "page": 14,
+          "words": 297,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n14 / 18 \n24 Investigation of",
+          "last": "ot establish an independent conflicting UI threshold. The new backend always reports \ncold/partial/provided context and uses the authoritative saved policy. \n \n"
+        },
+        {
+          "page": 15,
+          "words": 205,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n15 / 18 \n27 Executed verific",
+          "last": "atasets are unnecessary for normal startup. Scientific \nreproduction requires the separately preserved prepared-data snapshot and training/protocol records. \n \n"
+        },
+        {
+          "page": 16,
+          "words": 293,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n16 / 18 \n29 Limitations and ",
+          "last": "qualified by these \nevidence limits, rights and participant/organizer review. The documentation records those conditions rather \nthan declaring them solved. \n \n"
+        },
+        {
+          "page": 17,
+          "words": 566,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n17 / 18 \n30 References \n[1] ",
+          "last": "b repository, n.d.. Generator repository describes synthetic \ntransactions; its MIT licence does not establish the downstream dataset licence. Verified source \n"
+        },
+        {
+          "page": 18,
+          "words": 78,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n18 / 18 \n[19] kartik2112. Cr",
+          "last": "ed 11 December 2026; \ndeadline announced separately; presentation timing wording is internally inconsistent and needs organizer confirmation. \nVerified source \n"
+        }
+      ]
+    },
+    {
+      "file": "Fraud_Intelligence_Project_Brief.pdf",
+      "pages": 1,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 267,
+          "first": "Fraud Intelligence WP3.1 v2 | 13 December 2026\n1\nFraud Intelligence\nCorrected explainable synthetic ",
+          "last": "Avisa WP4; later correction/integration/documentation include Codex assistance. Review dataset\nrights and organizer/participant requirements before submission.\n"
+        }
+      ]
+    },
+    {
+      "file": "Fraud_Intelligence_Scientific_Report.pdf",
+      "pages": 33,
+      "page_text": [
+        {
+          "page": 1,
+          "words": 123,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n1 / 33 \nFraud Intelligence \n",
+          "last": "ed runtime. Original sources/releases and Avisa\u2019s frontend \nfoundation are preserved. No public publishing, deployment, slides or video production occurred. \n \n"
+        },
+        {
+          "page": 2,
+          "words": 264,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n2 / 33 \nContents \n1 Abstract",
+          "last": " and \npopulations are recorded in SCIENTIFIC_CLAIMS_REGISTRY.csv. External literature is cited numerically \nand listed in the references and references.bib. \n \n"
+        },
+        {
+          "page": 3,
+          "words": 302,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n3 / 33 \n1 Abstract and corre",
+          "last": "\nKeywords: synthetic transaction fraud; causal feature history; corrected ablation; XGBoost; calibration; cost-\nsensitive review; TreeSHAP; reproducibility. \n \n"
+        },
+        {
+          "page": 4,
+          "words": 267,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n4 / 33 \n2 Introduction and p",
+          "last": "s \nunavailable? These questions organize both historical and corrective work; no claim is made that every \noriginal hypothesis was prospectively registered. \n \n"
+        },
+        {
+          "page": 5,
+          "words": 224,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n5 / 33 \n3 Dataset provenance",
+          "last": "Sixteen Test-only cards have 163 records, all labelled fraud. Such simulator/cohort \nartifacts limit claims about unseen customers and future financial use. \n \n"
+        },
+        {
+          "page": 6,
+          "words": 123,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n6 / 33 \n4 Data quality and e",
+          "last": "ure 3. Actual prepared Train amount distributions, normalized within class. Logarithmic amount axis; dataset units \ndo not establish financial-loss savings. \n \n"
+        },
+        {
+          "page": 7,
+          "words": 92,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n7 / 33 \n5 Temporal category ",
+          "last": "on is inferred. \n \nFigure 5. Prepared Train category prevalence; denominators and original aggregate evidence remain available in the \nprior source package. \n \n"
+        },
+        {
+          "page": 8,
+          "words": 172,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n8 / 33 \n6 Original feature s",
+          "last": "er to distinct contracts. Numeric medians and categorical vocabularies are \nsaved fitted artifacts; no values are learned from a live submitted transaction. \n \n"
+        },
+        {
+          "page": 9,
+          "words": 173,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n9 / 33 \n7 Original feature s",
+          "last": "er to distinct contracts. Numeric medians and categorical vocabularies are \nsaved fitted artifacts; no values are learned from a live submitted transaction. \n \n"
+        },
+        {
+          "page": 10,
+          "words": 185,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n10 / 33 \n8 Behavioral defini",
+          "last": "chives. They are not active registry entries or official current R06/R07 competitors. Existing \nnumerical results were not relabelled as a 17-feature study. \n \n"
+        },
+        {
+          "page": 11,
+          "words": 204,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n11 / 33 \n9 Causal constructi",
+          "last": "oads are rejected. Expanding a rounded spreadsheet value to digits does not recover its \noriginal identifier. Exact card digits should be preserved as text. \n \n"
+        },
+        {
+          "page": 12,
+          "words": 194,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n12 / 33 \n10 Chronological re",
+          "last": "-selection/calibration/threshold \nprogram. Full selected-model Test evaluation followed freezing. This is not a claim of pristine prospective \nindependence. \n \n"
+        },
+        {
+          "page": 13,
+          "words": 201,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n13 / 33 \n11 Models preproces",
+          "last": "y handling are preserved exactly as fitted. Native and portable Validation/Test predictions \nagree exactly; numerical parity is not classification accuracy. \n \n"
+        },
+        {
+          "page": 14,
+          "words": 188,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n14 / 33 \n12 Corrected R06 in",
+          "last": " of established methods, \nnot invention of boosting, Platt scaling or SHAP. Costs are hypothetical error units; no verified financial \nsavings are asserted. \n \n"
+        },
+        {
+          "page": 15,
+          "words": 167,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n15 / 33 \n13 Corrected R07 fe",
+          "last": "lated causal effect for each feature. NoGeo best iteration 899 reaches the shared 900-estimator limit; \nconvergence beyond that budget was not investigated. \n \n"
+        },
+        {
+          "page": 16,
+          "words": 284,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n16 / 33 \n14 Operational mode",
+          "last": "g were frozen before full selected-model \nHistorical Test evaluation. Test results and the five manually reported cases did not drive a switch or \nretuning. \n \n"
+        },
+        {
+          "page": 17,
+          "words": 215,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n17 / 33 \n15 Calibration and ",
+          "last": "transactions. Calibration is applied exactly once, with positive class \n1. NoGeo uses its own fitted calibrator and threshold, not the previous Full policy. \n \n"
+        },
+        {
+          "page": 18,
+          "words": 193,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n18 / 33 \n16 Paired uncertain",
+          "last": "ictions on \nhistorical temporal blocks; it does not include uncertainty from the full training/search process or establish \nfuture distributional stability. \n \n"
+        },
+        {
+          "page": 19,
+          "words": 170,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n19 / 33 \n17 Frozen historica",
+          "last": "\navailable in the supplied artifacts. Test recall exceeds 90% here, but the later development selection target \nwas not met and no future guarantee follows. \n \n"
+        },
+        {
+          "page": 20,
+          "words": 68,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n20 / 33 \n18 Precision recall",
+          "last": "cores. \n \nFigure 12. Frozen NoGeo precision-recall curve; historical Test AP is 0.9370433883. \n \nFigure 13. Frozen NoGeo ROC curve; ROC-AUC is 0.9989139095. \n \n"
+        },
+        {
+          "page": 21,
+          "words": 125,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n21 / 33 \n19 Calibration cost",
+          "last": "nt-capacity scenarios, not a Test budget claim or a replacement for the live scalar threshold. Cost \nunits omit labor, recovery and customer-friction costs. \n \n"
+        },
+        {
+          "page": 22,
+          "words": 235,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n22 / 33 \n20 Comparison with ",
+          "last": "ction volume while keeping calendar-block \nexposure paired; these are descriptive historical uncertainty intervals, not a prospective performance \nwarranty. \n \n"
+        },
+        {
+          "page": 23,
+          "words": 149,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n23 / 33 \n21 Global exact Tre",
+          "last": "itive changes to \nfinal Platt-calibrated probability. Source sample membership is hash recorded; personal raw inputs are \nexcluded from public deliverables. \n \n"
+        },
+        {
+          "page": 24,
+          "words": 78,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n24 / 33 \n22 Representative c",
+          "last": "ll remaining features are aggregated explicitly. \n \nFigure 19. True-negative illustration; contributions reconstruct raw margin, not calibrated probability. \n \n"
+        },
+        {
+          "page": 25,
+          "words": 91,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n25 / 33 \n23 Representative e",
+          "last": "evidence is not evidence of wrongdoing. \n \nFigure 21. Genuine false-negative example; uncertainty and missed fraud remain despite improved aggregate recall. \n \n"
+        },
+        {
+          "page": 26,
+          "words": 297,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n26 / 33 \n24 Investigation of",
+          "last": "ot establish an independent conflicting UI threshold. The new backend always reports \ncold/partial/provided context and uses the authoritative saved policy. \n \n"
+        },
+        {
+          "page": 27,
+          "words": 146,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n27 / 33 \n25 Application arch",
+          "last": "gs fail explicitly. Native selected checkpoints and UBJSON/JSON portable runtime \nagree exactly. No online learning or external explanation service is used. \n \n"
+        },
+        {
+          "page": 28,
+          "words": 134,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n28 / 33 \n26 History persiste",
+          "last": "y/job records were verified \nagainst canonical metadata/features. Normal local inputs are not silently presented as fully contextualized \nbenchmark replays. \n \n"
+        },
+        {
+          "page": 29,
+          "words": 205,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n29 / 33 \n27 Executed verific",
+          "last": "atasets are unnecessary for normal startup. Scientific \nreproduction requires the separately preserved prepared-data snapshot and training/protocol records. \n \n"
+        },
+        {
+          "page": 30,
+          "words": 209,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n30 / 33 \n28 Team contributio",
+          "last": "cations and the approved M04 exclusion remain \nexplicit. Corrected R06/R07 results derive from actual saved outputs rather than relabelling earlier numbers. \n \n"
+        },
+        {
+          "page": 31,
+          "words": 293,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n31 / 33 \n29 Limitations and ",
+          "last": "qualified by these \nevidence limits, rights and participant/organizer review. The documentation records those conditions rather \nthan declaring them solved. \n \n"
+        },
+        {
+          "page": 32,
+          "words": 566,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n32 / 33 \n30 References \n[1] ",
+          "last": "b repository, n.d.. Generator repository describes synthetic \ntransactions; its MIT licence does not establish the downstream dataset licence. Verified source \n"
+        },
+        {
+          "page": 33,
+          "words": 78,
+          "first": "FRAUD INTELLIGENCE  /  SCIENTIFIC REPORT \nWP3.1  v2   13 December 2026 \n33 / 33 \n[19] kartik2112. Cr",
+          "last": "ed 11 December 2026; \ndeadline announced separately; presentation timing wording is internally inconsistent and needs organizer confirmation. \nVerified source \n"
+        }
+      ]
+    }
+  ],
+  "total_pages": 84,
+  "rasterized_all_pages": true,
+  "visual_review": "Contact sheets and individual pages reviewed separately; rendering alone is not a layout pass."
+}

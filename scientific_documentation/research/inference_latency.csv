@@ -1,0 +1,5 @@
+model,rows_per_batch,repeats,batch_median_ms,batch_p95_ms,per_row_amortized_median_ms,scope
+Full,100,20,7.960650000313763,10.854309998285316,0.07960650000313763,Local CPU native pipeline inference including preprocessing; not service latency
+NoGeo,100,20,6.000800000037998,8.155354999871635,0.06000800000037998,Local CPU native pipeline inference including preprocessing; not service latency
+NoTemporal,100,20,7.703549998041126,9.481139998933942,0.07703549998041126,Local CPU native pipeline inference including preprocessing; not service latency
+NoBehavior,100,20,6.905999998707557,9.83458499849803,0.06905999998707557,Local CPU native pipeline inference including preprocessing; not service latency

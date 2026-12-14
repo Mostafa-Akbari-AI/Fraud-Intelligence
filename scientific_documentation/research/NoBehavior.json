@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "data": {
+      "train": "b03d97fd98e341c3602f304e97275c468afb5f8bb21274914e03e4826f2768ce",
+      "labels": "0efe696ced0051cb1cd2d256643f04ac412a123bd07b67abea516d760cbe7599",
+      "validation": "d48d1a8961029e2b97770f4920b35342f327a1f5b2497437c41ff8867b05580f",
+      "validation_labels": "0100ef2e394e3c5f2e9427a69eb7d69f3a6d0c9aa357126f270380de56daba43",
+      "membership": "09fa49c42509e24342c2c8c7dc22c81b8c96384d7c5e38e9d55f7c299653047c",
+      "validation_membership": "072ce1a78ddd5bc05b4cdc7dca6f70f1837ddcda1b11235a765815ee6a518f20"
+    },
+    "ordered_features": [
+      "merchant",
+      "category",
+      "amt",
+      "gender",
+      "city",
+      "state",
+      "lat",
+      "long",
+      "city_pop",
+      "job",
+      "merch_lat",
+      "merch_long",
+      "zip_category",
+      "hour",
+      "day_of_week",
+      "distance_km",
+      "age"
+    ],
+    "dtypes": {
+      "merchant": "object",
+      "category": "object",
+      "amt": "float64",
+      "gender": "object",
+      "city": "object",
+      "state": "object",
+      "lat": "float64",
+      "long": "float64",
+      "city_pop": "int64",
+      "job": "object",
+      "merch_lat": "float64",
+      "merch_long": "float64",
+      "zip_category": "object",
+      "hour": "int8",
+      "day_of_week": "object",
+      "distance_km": "float64",
+      "age": "float64"
+    },
+    "params": {
+      "n_estimators": 900,
+      "learning_rate": 0.02325951592241212,
+      "max_depth": 7,
+      "min_child_weight": 6,
+      "subsample": 0.6739417822102108,
+      "colsample_bytree": 0.9878338511058234,
+      "reg_alpha": 0.7510418138777541,
+      "reg_lambda": 5.727904470799623,
+      "gamma": 4.474136752138244,
+      "scale_pos_weight": 172.8170241286863,
+      "random_state": 42,
+      "objective": "binary:logistic",
+      "eval_metric": "aucpr",
+      "early_stopping_rounds": 60,
+      "tree_method": "hist",
+      "n_jobs": 4
+    },
+    "source_sha256": "e8929315579a3595cddb81091d4d280dc8c03ea32619d27b93729bb397cd891f",
+    "feature_group_sha256": "ba27e4e3f524114d23665b856d7dcb37b18274bb063453a571762cf0ae0d4678",
+    "versions": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.4.0",
+      "joblib": "1.5.3"
+    }
+  },
+  "model_sha256": "b84dead0ca33aef20f07b653cdb52bd795a652acdb9fe1518bcd21fd524f8d31",
+  "best_iteration": 493,
+  "training_seconds": 834.406296600002,
+  "fitted_preprocessing_sha256": "b3aab97beebd9004795d9dc9742c9a145ddfacd6549c54950adcb89b77d86ae3"
+}

@@ -1,0 +1,6 @@
+{
+  "renderer": "Microsoft Word 16 COM, isolated instance",
+  "pages": 18,
+  "canonical_renderer": "Attempted; LibreOffice missing, see canonical_renderer.log",
+  "fallback": "Actual editable DOCX exported with updated native contents and page fields"
+}

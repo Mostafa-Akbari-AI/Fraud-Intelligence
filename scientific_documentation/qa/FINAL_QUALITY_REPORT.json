@@ -1,0 +1,211 @@
+{
+  "status": "PASS",
+  "pdf_files": 33,
+  "pdf_pages": 84,
+  "pdfs": [
+    {
+      "file": "diagrams/calibration_policy.pdf",
+      "pages": 1,
+      "sha256": "ddad29926283d055d2d252685bec55e997fbe750dc80c67ca000d762e2848684",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/database_history.pdf",
+      "pages": 1,
+      "sha256": "52ca7a21237242e8581b38eac754a8f0457ca1de88d6075b2ad54cefe89f9468",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/explainability_flow.pdf",
+      "pages": 1,
+      "sha256": "31879c67a3fcfbfe8a7eb099674b224e406af180ac4b388bf5f17319f93977ff",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/frontend_backend.pdf",
+      "pages": 1,
+      "sha256": "c44e1a0b17c6df2ff91aee2e6583bd2fcf0a7e6844f5751fe3e6784d0767fb6b",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/live_inference.pdf",
+      "pages": 1,
+      "sha256": "5219ac29fba2a60a1f27cae5f0f2c0e1e41372ed2828bbbbd4914e7aff4feff2",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/offline_research.pdf",
+      "pages": 1,
+      "sha256": "cd388751d761300c8079b93635b7f98cdbac087303c0731ebe5a5da44041160c",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "diagrams/overall_architecture.pdf",
+      "pages": 1,
+      "sha256": "5c004d2a11e575a25c24a8d6671f897658c1369448eb0e05b779b7fe03853d06",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/ablation_comparison.pdf",
+      "pages": 1,
+      "sha256": "058327ad6421f93c0c38f68a9054b14b3231d699f3b984c97d54836dca17e20b",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/alert_budget.pdf",
+      "pages": 1,
+      "sha256": "dac17aa06b94a5eb55a2b1760f42cfca6ae96e39d10c1d43be97fa54b6d83085",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/cost_threshold.pdf",
+      "pages": 1,
+      "sha256": "5eec16496f57e68cb02bd7bd7d4926663df523a7adbd045bb38fd5e00f2f5cdd",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/dataset_split.pdf",
+      "pages": 1,
+      "sha256": "6f7c61aa0bc7b6e742da4a517f68d24becf77c7cea531e146c8b184620851408",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/development_calibration_methods.pdf",
+      "pages": 1,
+      "sha256": "d8253a845b8db29f34ba1d9419f2c08b4f758a154e2d3b9aa23316082cf8bfe1",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/eda_amount_distribution.pdf",
+      "pages": 1,
+      "sha256": "6fd472162d03a75b4808c3771d38c486f7719e07e869f7b6a0986a5a34bf74d8",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/eda_behavior_geography.pdf",
+      "pages": 1,
+      "sha256": "52dd72980f21b23bfdc65ada946da6cedeef4c82b1e90a6a3bc572850e332f96",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/eda_category_fraud.pdf",
+      "pages": 1,
+      "sha256": "fe134fd523ecdaa34a13d6746dd15b692faeb77f927f577d25c9ed784a7a7deb",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/eda_class_distribution.pdf",
+      "pages": 1,
+      "sha256": "2fb1737c0999ec05ac9f4dfabc81d82247f10eb058e58e37ecc0960e48c49fb0",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/eda_hourly_fraud.pdf",
+      "pages": 1,
+      "sha256": "e0ebfcfc9fc2dd5100374559fab377f5ac3f76ea9e82ab686ebe591b68ee8fe0",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/historical_test_calibration.pdf",
+      "pages": 1,
+      "sha256": "fe3a39403ff5ddee34e7cf084c763e2690570b58423b4ffcef865ebc591819bc",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/historical_test_confusion.pdf",
+      "pages": 1,
+      "sha256": "8afb3fdb546fa2f047ac67a202a2913037871eb652a760b7d1486e65f53920ac",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/historical_test_pr.pdf",
+      "pages": 1,
+      "sha256": "38a3975bb10b63f8c960f4d75fb104b0f94b73afff4dc8f24071995084ba7afa",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/historical_test_roc.pdf",
+      "pages": 1,
+      "sha256": "1e85b32fe47259e5ad3652c38df14116ed31325b8f724992a25c43c2ee96a923",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/innovation_comparison.pdf",
+      "pages": 1,
+      "sha256": "00a17d50d9318f12490781ce196c153c0839191f0ad109ca2b53126935838de2",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/operational_comparison.pdf",
+      "pages": 1,
+      "sha256": "5bc5d804d57a5db7efa6c1765b677f47b7c101007ede48d00168a387e4c59c74",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/shap_beeswarm.pdf",
+      "pages": 1,
+      "sha256": "c5003aea0592ddb56612d554a55e86d7c1b9e235aa82f7b85eece62c413709d7",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/shap_importance.pdf",
+      "pages": 1,
+      "sha256": "2d359a7083a791f3d407a25a012ed60f3cff393c761266c7cd0cf3dc949e33b2",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/waterfall_FN.pdf",
+      "pages": 1,
+      "sha256": "69177d48b0b784aefe6c02cac4d54db53750e16f5547d2458ec5be48efc2f020",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/waterfall_FP.pdf",
+      "pages": 1,
+      "sha256": "6fe0a6d1f4e5cf14f065ec7c0fa60081100ae2a57450f68e9c11357f55b3b228",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/waterfall_TN.pdf",
+      "pages": 1,
+      "sha256": "8f6869711433bcf9b05dfb9288a92ca2034f3c2eb677869cffa9213f65c6a618",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "figures/waterfall_TP.pdf",
+      "pages": 1,
+      "sha256": "71de223f346cad2d80f13742ec5e3425cd3f6a4581df03ae9f8b3d939f94c67b",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "Fraud_Intelligence_Executive_Summary.pdf",
+      "pages": 3,
+      "sha256": "5868d24a18071b334fd4f1e4844e96c0fdeb7f7ff369fe247b232b4b10c81bf6",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "Fraud_Intelligence_Final_Model_Selection_Report.pdf",
+      "pages": 18,
+      "sha256": "8bc799647575dc8f9e2909c0d44caa136b7ddc96c033aa20e8d435c5e0b525a2",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "Fraud_Intelligence_Project_Brief.pdf",
+      "pages": 1,
+      "sha256": "a3aac1380ad8dbf8f451d7f8e30b41be77c2f52b090ba34aff833e580049c220",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    },
+    {
+      "file": "Fraud_Intelligence_Scientific_Report.pdf",
+      "pages": 33,
+      "sha256": "3919139c7c3eeb2b038a58e0cdfeb72ed920c8b0e51db9a32ef0557b13b2fa6d",
+      "visual_review": "Reviewed rendered pages/contact sheets; legible tables/figures, intact margins, no observed clipping. Minor unchanged pages carried forward after prose-only spacing/encoding fixes."
+    }
+  ],
+  "word_export": "Actual editable DOCX exported with updated TOC and page fields; owned isolated Word instance after canonical renderer lacked LibreOffice",
+  "workbooks": "Artifact SDK rendered all sheets/ranges; zero formula errors;22/6 task totals changed to21/7 and restored;31 feature rows,28 original tasks,16 separate corrective items",
+  "unicode_scan": "PASS; explicit UTF8",
+  "figure_paths": "PASS for all29 figure sets in both handoffs",
+  "original_assignment_pdf": "Previously read all six supplied pages; retained as historical internal allocation",
+  "scientific_qualifications": "Unmet later development recall target, uncertain paired differences, synthetic exposed Test and unknown original case payloads remain explicit"
+}
