@@ -1,0 +1,30 @@
+id,title,png,svg,pdf,source,dpi
+historical_test_pr,Precision curve,frontend/figures/historical_test_pr.png,frontend/figures/historical_test_pr.svg,frontend/figures/historical_test_pr.pdf,WP3.1 saved outputs,300
+historical_test_roc,True positive rate curve,frontend/figures/historical_test_roc.png,frontend/figures/historical_test_roc.svg,frontend/figures/historical_test_roc.pdf,WP3.1 saved outputs,300
+historical_test_confusion,Historical Test confusion matrix,frontend/figures/historical_test_confusion.png,frontend/figures/historical_test_confusion.svg,frontend/figures/historical_test_confusion.pdf,WP3.1 saved outputs,300
+historical_test_calibration,Test reliability,frontend/figures/historical_test_calibration.png,frontend/figures/historical_test_calibration.svg,frontend/figures/historical_test_calibration.pdf,WP3.1 saved outputs,300
+cost_threshold,Development cost threshold curve,frontend/figures/cost_threshold.png,frontend/figures/cost_threshold.svg,frontend/figures/cost_threshold.pdf,WP3.1 saved outputs,300
+ablation_comparison,Corrected R07 | final Validation third,frontend/figures/ablation_comparison.png,frontend/figures/ablation_comparison.svg,frontend/figures/ablation_comparison.pdf,Corrected saved R06/R07 output tables; raw-score policies,300
+innovation_comparison,Corrected R06 | final Validation third,frontend/figures/innovation_comparison.png,frontend/figures/innovation_comparison.svg,frontend/figures/innovation_comparison.pdf,Corrected saved R06/R07 output tables; raw-score policies,300
+alert_budget,Development review budgets,frontend/figures/alert_budget.png,frontend/figures/alert_budget.svg,frontend/figures/alert_budget.pdf,WP3.1 saved outputs,300
+shap_importance,Selected NoGeo global TreeSHAP,frontend/figures/shap_importance.png,frontend/figures/shap_importance.svg,frontend/figures/shap_importance.pdf,Genuine 120-row outcome-stratified sample; population weights,300
+shap_beeswarm,Selected NoGeo TreeSHAP sample,frontend/figures/shap_beeswarm.png,frontend/figures/shap_beeswarm.svg,frontend/figures/shap_beeswarm.pdf,WP3.1 saved outputs,300
+waterfall_TP,Genuine TP explanation,frontend/figures/waterfall_TP.png,frontend/figures/waterfall_TP.svg,frontend/figures/waterfall_TP.pdf,WP3.1 saved outputs,300
+waterfall_TN,Genuine TN explanation,frontend/figures/waterfall_TN.png,frontend/figures/waterfall_TN.svg,frontend/figures/waterfall_TN.pdf,WP3.1 saved outputs,300
+waterfall_FP,Genuine FP explanation,frontend/figures/waterfall_FP.png,frontend/figures/waterfall_FP.svg,frontend/figures/waterfall_FP.pdf,WP3.1 saved outputs,300
+waterfall_FN,Genuine FN explanation,frontend/figures/waterfall_FN.png,frontend/figures/waterfall_FN.svg,frontend/figures/waterfall_FN.pdf,WP3.1 saved outputs,300
+operational_comparison,Operational candidate comparison,frontend/figures/operational_comparison.png,frontend/figures/operational_comparison.svg,frontend/figures/operational_comparison.pdf,WP3.1 saved outputs,300
+eda_class_distribution,eda class distribution,frontend/figures/eda_class_distribution.png,frontend/figures/eda_class_distribution.svg,frontend/figures/eda_class_distribution.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_amount_distribution,eda amount distribution,frontend/figures/eda_amount_distribution.png,frontend/figures/eda_amount_distribution.svg,frontend/figures/eda_amount_distribution.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_hourly_fraud,eda hourly fraud,frontend/figures/eda_hourly_fraud.png,frontend/figures/eda_hourly_fraud.svg,frontend/figures/eda_hourly_fraud.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_category_fraud,eda category fraud,frontend/figures/eda_category_fraud.png,frontend/figures/eda_category_fraud.svg,frontend/figures/eda_category_fraud.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+eda_behavior_geography,eda behavior geography,frontend/figures/eda_behavior_geography.png,frontend/figures/eda_behavior_geography.svg,frontend/figures/eda_behavior_geography.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+dataset_split,dataset split,frontend/figures/dataset_split.png,frontend/figures/dataset_split.svg,frontend/figures/dataset_split.pdf,Previously verified canonical WP1 descriptive aggregation; unchanged,300
+overall_architecture,overall architecture,docs/diagrams/overall_architecture.png,docs/diagrams/overall_architecture.svg,docs/diagrams/overall_architecture.pdf,Verified WP3.1 implementation and chronological protocol,300
+offline_research,offline research,docs/diagrams/offline_research.png,docs/diagrams/offline_research.svg,docs/diagrams/offline_research.pdf,Verified WP3.1 implementation and chronological protocol,300
+live_inference,live inference,docs/diagrams/live_inference.png,docs/diagrams/live_inference.svg,docs/diagrams/live_inference.pdf,Verified WP3.1 implementation and chronological protocol,300
+calibration_policy,calibration policy,docs/diagrams/calibration_policy.png,docs/diagrams/calibration_policy.svg,docs/diagrams/calibration_policy.pdf,Verified WP3.1 implementation and chronological protocol,300
+database_history,database history,docs/diagrams/database_history.png,docs/diagrams/database_history.svg,docs/diagrams/database_history.pdf,Verified WP3.1 implementation and chronological protocol,300
+explainability_flow,explainability flow,docs/diagrams/explainability_flow.png,docs/diagrams/explainability_flow.svg,docs/diagrams/explainability_flow.pdf,Verified WP3.1 implementation and chronological protocol,300
+frontend_backend,frontend backend,docs/diagrams/frontend_backend.png,docs/diagrams/frontend_backend.svg,docs/diagrams/frontend_backend.pdf,Verified WP3.1 implementation and chronological protocol,300
+development_calibration_methods,NoGeo three-method development reliability,frontend/figures/development_calibration_methods.png,frontend/figures/development_calibration_methods.svg,frontend/figures/development_calibration_methods.pdf,Saved NoGeo calibration candidates and identical method-selection43223 development rows; no fitting,300

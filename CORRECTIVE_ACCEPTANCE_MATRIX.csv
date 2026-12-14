@@ -1,0 +1,17 @@
+item,requirement,status,evidence,qualification
+F01,Preservation and source inventory,VERIFIED,inputs_before.json; originals_verification.json,Executed evidence documented; original contributions preserved
+F02,Authoritative shared feature groups,VERIFIED,feature_groups.json; wp1_group_provenance.json,Executed evidence documented; original contributions preserved
+F03,Superseded19 removed from active release,VERIFIED,historical_audit; active bundle inventory,Executed evidence documented; original contributions preserved
+F04,Corrected17 actual training,VERIFIED,NoBehavior.json; training.log; portable verification,Executed evidence documented; original contributions preserved
+F05,Corrected R06,VERIFIED,innovation_results.csv,Executed evidence documented; original contributions preserved
+F06,Corrected R07,VERIFIED,ablation_results.csv,Executed evidence documented; original contributions preserved
+F07,Development model reselection,QUALIFIED,final_selection.json; selection_protocol.json,None reached90% later development recall; prespecified fallback; paired intervals include zero
+F08,Calibration and policy freeze,VERIFIED,calibration_comparison.csv; operational_freeze.json,Executed evidence documented; original contributions preserved
+F09,Five reported cases,QUALIFIED,legacy_case_predictions.json; final_case_parity.json; identifier_and_shap_audit.json,Exact original API payloads/history unavailable; one original rounded score not reproduced
+F10,Offline/live features,VERIFIED,final_case_parity.json,Executed evidence documented; original contributions preserved
+F11,Risk/decision semantics,VERIFIED,app_tests.xml; browser_verification.json,Executed evidence documented; original contributions preserved
+F12,Six-path prediction parity,VERIFIED,browser_case_parity.json; final_case_parity.json,Executed evidence documented; original contributions preserved
+F13,Frozen historical Test,QUALIFIED,historical_test_evaluation.json,Historically observed synthetic Test; no independent prospective cohort
+F14,Operational integration,VERIFIED,application; operational_freeze.json,Executed evidence documented; original contributions preserved
+F15,Current documentation,QUALIFIED,"claims, figures, reports, workbooks","Participant/mentor rights, understanding and current organizer review remain external"
+F16,Regression and fresh packaging,VERIFIED,app_tests.xml; fresh_verification.json; final archive verification,Final member-byte/CRC and inference checks recorded separately

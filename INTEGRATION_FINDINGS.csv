@@ -1,0 +1,8 @@
+id,issue,resolution,status
+C01,Incomplete NoBehavior definition,Remove all14 WP1 behavioral inputs; actually fit17,VERIFIED
+C02,Model binding and calibration,Select controlled NoGeo22 on development and fit its own Platt/policy; coherent hashes,VERIFIED
+C03,Missing live history provenance,Disclose cold/partial/provided context; strict past-only ledger; precise identifier validation,VERIFIED
+C04,Historical model database mismatch,Reject mixed model histories without deletion; explicit separate workspace/migration,VERIFIED
+C05,Five original live results,Separate reported and reconstructed evidence; one genuine complete-context miss; unknown original payloads,QUALIFIED
+C06,90% later development recall target,None attained target; prespecified fallback and uncertainty disclosed,QUALIFIED
+C07,Fresh extraction and current regression,"Actual setup,three launchers,59 tests,native/portable/API/SHAP verified",VERIFIED

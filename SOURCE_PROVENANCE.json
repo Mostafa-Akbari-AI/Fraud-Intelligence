@@ -1,0 +1,8 @@
+{
+  "original_source_inventory": "docs/science_evidence/originals_verification.json",
+  "original_files_preserved": 1639,
+  "original_archive_fingerprints": "See SOURCE_INVENTORY.csv in scientific documentation ZIP",
+  "shared_contract": "feature_groups.json",
+  "frozen_identity": "docs/science_evidence/E10_operational_freeze.json",
+  "note": "Original release and corrected release are distinct; current app registry has one selected NoGeo22 checkpoint. Superseded19 is excluded and preserved separately."
+}

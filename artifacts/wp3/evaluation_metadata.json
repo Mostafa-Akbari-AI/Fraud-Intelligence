@@ -1,0 +1,8 @@
+{
+  "policy_sha256": "a69b7d72f95bc3a2fbe95369649b342a56de59aa24c04e86419329d16ff250b0",
+  "test_role": "historically exposed evaluation only, never selection",
+  "population": 555719,
+  "development_protocol": "selection_protocol.json",
+  "calibration_selection_before_test": true,
+  "freeze_record_sha256": "1ed305067948f70ea65c531f28a0d95d6db645f5058a9d65fbde4aebc8fff009"
+}

@@ -1,0 +1,3 @@
+# Local demonstration guide
+
+Run setup.bat, then start_demo.bat. Open http://127.0.0.1:8001. Confirm the new isolated history and selected NoGeo model identity. Use the supplied sample CSV and inspect successes, partial errors, risk flags and actual SHAP dialog. Explain cold/partial-history warnings and the hypothetical nature of costs. Visit saved historical performance and current research comparisons. Use start_streamlit.bat for the companion interface. Stop launchers with Ctrl+C. A demonstration does not replace benchmark evaluation or competition participant/organizer review. No slides or video are included.

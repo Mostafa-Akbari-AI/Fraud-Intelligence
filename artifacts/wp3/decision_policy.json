@@ -1,0 +1,52 @@
+{
+  "policy_version": "3.1.0",
+  "model_id": "XGBoost NoGeo",
+  "model_sha256": "7ad1d8b7c07395babd0faef62d5aa1c3d868473612f236f36951551f4ea550a4",
+  "preprocessing_sha256": "b0a320ec8b16d74304b0938cc8355a02c5100c143052f9be233e8490d52a60f7",
+  "model_version": "3.1.0",
+  "calibration_method": "platt",
+  "calibration_sha256": "288c7d5ae9a43e01208e5ce82b3809a151969d260ee767eaf8d25257d60fa0ee",
+  "score_domain": "calibrated_probability",
+  "threshold": 0.08557672005586488,
+  "recall_target": 0.9,
+  "cost_weights": {
+    "FN": 8,
+    "FP": 1
+  },
+  "positive_class": 1,
+  "operator": ">=",
+  "tie_breaking": [
+    "lowest cost",
+    "highest threshold"
+  ],
+  "selection_partition": {
+    "rows": 64834,
+    "frauds": 463,
+    "min_time": "2020-05-02 11:09:29",
+    "max_time": "2020-05-29 12:29:50",
+    "identity_sha256": "fb0fb9b7b1e916f6b35e22afcd1d53efcffeaf3e871a003fd7d95a9d1c76a400"
+  },
+  "constrained_point": {
+    "threshold": 0.1661321229145186,
+    "TP": 445,
+    "FP": 63,
+    "FN": 18,
+    "TN": 64308,
+    "Recall": 0.9611231101511879,
+    "Cost": 207,
+    "alerts": 508
+  },
+  "unconstrained_point": {
+    "threshold": 0.1661321229145186,
+    "TP": 445,
+    "FP": 63,
+    "FN": 18,
+    "TN": 64308,
+    "Recall": 0.9611231101511879,
+    "Cost": 207,
+    "alerts": 508
+  },
+  "selection_protocol": "WP3.1 development roles after shared stopping third",
+  "cost_fn_weight": 8,
+  "cost_fp_weight": 1
+}

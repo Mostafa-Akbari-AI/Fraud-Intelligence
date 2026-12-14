@@ -1,0 +1,23 @@
+feature,mean_absolute_margin_shap,estimator
+amt,2.433748910693621,Outcome-stratified 120-row sample with population weights
+category,1.5785932179538384,Outcome-stratified 120-row sample with population weights
+amt_to_category_ratio,1.4811906889124504,Outcome-stratified 120-row sample with population weights
+hour,1.2807245559550176,Outcome-stratified 120-row sample with population weights
+amt_std_prev_30d,0.5617926268875909,Outcome-stratified 120-row sample with population weights
+amt_mean_prev_30d,0.5250469854488946,Outcome-stratified 120-row sample with population weights
+seconds_since_previous,0.4961758461429915,Outcome-stratified 120-row sample with population weights
+age,0.3896529042215744,Outcome-stratified 120-row sample with population weights
+amt_count_prev_30d,0.36071841806265537,Outcome-stratified 120-row sample with population weights
+tx_count_prev_7d,0.3411803031693514,Outcome-stratified 120-row sample with population weights
+amt_to_job_ratio,0.31975896507589024,Outcome-stratified 120-row sample with population weights
+tx_count_prev_24h,0.31663063469670344,Outcome-stratified 120-row sample with population weights
+amt_deviation_prev_30d,0.3158911338203365,Outcome-stratified 120-row sample with population weights
+amt_median_prev_30d,0.25537872954502133,Outcome-stratified 120-row sample with population weights
+job,0.2442958428358408,Outcome-stratified 120-row sample with population weights
+amt_zscore_prev_30d,0.2157160876806649,Outcome-stratified 120-row sample with population weights
+amt_ratio_prev_30d,0.1465189249394901,Outcome-stratified 120-row sample with population weights
+amount_vs_card_median,0.1430800743894817,Outcome-stratified 120-row sample with population weights
+merchant,0.13784704318232383,Outcome-stratified 120-row sample with population weights
+day_of_week,0.11515195476234708,Outcome-stratified 120-row sample with population weights
+gender,0.048273114279656484,Outcome-stratified 120-row sample with population weights
+tx_count_prev_1h,0.04144536267933335,Outcome-stratified 120-row sample with population weights
