@@ -1,0 +1,800 @@
+{
+  "features": [
+    {
+      "index": 1,
+      "feature": "merchant",
+      "type": "object",
+      "group": "Base",
+      "description": "Merchant name (all prefixed with 'fraud_' across both classes).",
+      "definition": "Raw string",
+      "history": "Prefix occurs in both classes; prefix alone is not a target indicator",
+      "source_cold_start": "Current raw input is required; see current fitted handling",
+      "operational_handling": "Saved category vocabulary; one-hot unknown ignored; None remains unknown; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 2,
+      "feature": "category",
+      "type": "object",
+      "group": "Base",
+      "description": "Merchant business category (14 categories).",
+      "definition": "Raw string",
+      "history": "Static transaction attribute",
+      "source_cold_start": "Current raw input is required; see current fitted handling",
+      "operational_handling": "Saved category vocabulary; one-hot unknown ignored; None remains unknown; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 3,
+      "feature": "amt",
+      "type": "float64",
+      "group": "Base",
+      "description": "Transaction monetary amount in USD.",
+      "definition": "float64 USD amount",
+      "history": "Known at transaction time",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 4,
+      "feature": "gender",
+      "type": "object",
+      "group": "Base",
+      "description": "Cardholder gender ('F' or 'M').",
+      "definition": "Raw string",
+      "history": "Static customer attribute",
+      "source_cold_start": "Current raw input is required; see current fitted handling",
+      "operational_handling": "Saved category vocabulary; one-hot unknown ignored; None remains unknown; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 5,
+      "feature": "city",
+      "type": "object",
+      "group": "Geographic",
+      "description": "Cardholder billing city.",
+      "definition": "Raw string",
+      "history": "Static customer attribute",
+      "source_cold_start": "Raw attribute required; unused by operational NoGeo",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 6,
+      "feature": "state",
+      "type": "object",
+      "group": "Geographic",
+      "description": "Cardholder US state abbreviation.",
+      "definition": "Raw string",
+      "history": "Static customer attribute",
+      "source_cold_start": "Current raw input is required; see current fitted handling",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 7,
+      "feature": "lat",
+      "type": "float64",
+      "group": "Geographic",
+      "description": "Cardholder billing latitude in degrees.",
+      "definition": "float64 in [-90, 90]",
+      "history": "Static customer coordinate",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 8,
+      "feature": "long",
+      "type": "float64",
+      "group": "Geographic",
+      "description": "Cardholder billing longitude in degrees.",
+      "definition": "float64 in [-180, 180]",
+      "history": "Static customer coordinate",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 9,
+      "feature": "city_pop",
+      "type": "int64",
+      "group": "Geographic",
+      "description": "Population of cardholder's city.",
+      "definition": "int64",
+      "history": "Static demographic attribute",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 10,
+      "feature": "job",
+      "type": "object",
+      "group": "Base",
+      "description": "Cardholder occupation title.",
+      "definition": "Raw string",
+      "history": "Static customer attribute",
+      "source_cold_start": "Unknown category ignored by saved one-hot vocabulary",
+      "operational_handling": "Saved category vocabulary; one-hot unknown ignored; None remains unknown; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 11,
+      "feature": "merch_lat",
+      "type": "float64",
+      "group": "Geographic",
+      "description": "Merchant latitude in degrees.",
+      "definition": "float64 in [-90, 90]",
+      "history": "Known at transaction time",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 12,
+      "feature": "merch_long",
+      "type": "float64",
+      "group": "Geographic",
+      "description": "Merchant longitude in degrees.",
+      "definition": "float64 in [-180, 180]",
+      "history": "Known at transaction time",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 13,
+      "feature": "seconds_since_previous",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Elapsed seconds since the card's strictly previous transaction.",
+      "definition": "t - max(t_prev < t) per cc_num",
+      "history": "Strictly past (< t); excludes same timestamp",
+      "source_cold_start": "NaN for cold-start / first card transaction",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 14,
+      "feature": "tx_count_prev_1h",
+      "type": "int64",
+      "group": "Per-card history",
+      "description": "Number of strictly prior transactions on same card in [t - 3600s, t).",
+      "definition": "count(t - 3600 <= t_hist < t)",
+      "history": "Strictly past (< t); excludes same timestamp",
+      "source_cold_start": "0 for cold-start",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 15,
+      "feature": "tx_count_prev_24h",
+      "type": "int64",
+      "group": "Per-card history",
+      "description": "Number of strictly prior transactions on same card in [t - 86400s, t).",
+      "definition": "count(t - 86400 <= t_hist < t)",
+      "history": "Strictly past (< t); excludes same timestamp",
+      "source_cold_start": "0 for cold-start",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 16,
+      "feature": "tx_count_prev_7d",
+      "type": "int64",
+      "group": "Per-card history",
+      "description": "Number of strictly prior transactions on same card in [t - 604800s, t).",
+      "definition": "count(t - 604800 <= t_hist < t)",
+      "history": "Strictly past (< t); excludes same timestamp",
+      "source_cold_start": "0 for cold-start",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 17,
+      "feature": "amt_mean_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Mean transaction amount on same card in strictly prior 30-day window.",
+      "definition": "mean(amt in [t - 30d, t))",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when amt_count_prev_30d == 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 18,
+      "feature": "amt_deviation_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Difference between current amount and card's prior 30-day mean.",
+      "definition": "amt - amt_mean_prev_30d",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when amt_count_prev_30d == 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 19,
+      "feature": "amt_ratio_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Ratio of current amount to card's prior 30-day mean.",
+      "definition": "amt / amt_mean_prev_30d (mean > 0)",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when count == 0 or mean <= 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 20,
+      "feature": "amt_count_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Count of strictly prior transactions on same card in past 30 days (float64).",
+      "definition": "float64(count in [t - 30d, t))",
+      "history": "Strictly past (< t); dtype float64 matches Model2.ipynb",
+      "source_cold_start": "0.0 for cold-start",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 21,
+      "feature": "amt_std_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Population standard deviation (ddof=0) of card's prior 30-day amounts.",
+      "definition": "sqrt(max(E[x^2] - E[x]^2, 0))",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when count == 0; 0.0 when count == 1",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 22,
+      "feature": "amt_zscore_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Standardized amount deviation relative to card's prior 30-day volatility.",
+      "definition": "(amt - mean_30d) / std_30d if count >= 2 and std > 0",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when count < 2 or std == 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 23,
+      "feature": "amt_median_prev_30d",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Median transaction amount on same card in prior 30-day window.",
+      "definition": "median(amt in [t - 30d, t))",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when amt_count_prev_30d == 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 24,
+      "feature": "amount_vs_card_median",
+      "type": "float64",
+      "group": "Per-card history",
+      "description": "Difference between current amount and card's prior 30-day median.",
+      "definition": "amt - amt_median_prev_30d",
+      "history": "Strictly past (< t); no target used",
+      "source_cold_start": "NaN when amt_count_prev_30d == 0",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 25,
+      "feature": "zip_category",
+      "type": "object",
+      "group": "Geographic",
+      "description": "Standardized 5-digit zero-padded US postal ZIP code.",
+      "definition": "str(zip).zfill(5)",
+      "history": "Deterministic transformation of raw zip",
+      "source_cold_start": "Current raw input is required; see current fitted handling",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 26,
+      "feature": "amt_to_category_ratio",
+      "type": "float64",
+      "group": "Group history",
+      "description": "Ratio of current amount to strictly prior expanding mean of same category.",
+      "definition": "amt / expanding_mean(category, t_hist < t)",
+      "history": "Strictly past (< t); simultaneous timestamps excluded",
+      "source_cold_start": "NaN if unseen category in prior history",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 27,
+      "feature": "amt_to_job_ratio",
+      "type": "float64",
+      "group": "Group history",
+      "description": "Ratio of current amount to strictly prior expanding mean of same job.",
+      "definition": "amt / expanding_mean(job, t_hist < t)",
+      "history": "Strictly past (< t); simultaneous timestamps excluded",
+      "source_cold_start": "NaN if unseen job in prior history",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 28,
+      "feature": "hour",
+      "type": "int8",
+      "group": "Temporal",
+      "description": "Hour of day of the transaction (0 to 23).",
+      "definition": "dt.hour.astype('int8')",
+      "history": "Extracted from current transaction timestamp",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 29,
+      "feature": "day_of_week",
+      "type": "object",
+      "group": "Temporal",
+      "description": "Day of week name ('Monday'..'Sunday').",
+      "definition": "dt.day_name()",
+      "history": "Extracted from current transaction timestamp",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Saved category vocabulary; one-hot unknown ignored; None remains unknown; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 30,
+      "feature": "distance_km",
+      "type": "float64",
+      "group": "Geographic",
+      "description": "Great-circle Haversine distance between cardholder and merchant (km).",
+      "definition": "2 * 6371 * arcsin(sqrt(clip(a, 0, 1)))",
+      "history": "Computed solely from current lat/long & merch_lat/long",
+      "source_cold_start": "Required non-null",
+      "operational_handling": "Not selected by NoGeo; available for WP1 audit/other controlled variants; selected=False",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    },
+    {
+      "index": 31,
+      "feature": "age",
+      "type": "float64",
+      "group": "Base",
+      "description": "Cardholder completed age in years at transaction date.",
+      "definition": "year_diff - (tx_mmdd < dob_mmdd)",
+      "history": "Derived from static dob and current timestamp",
+      "source_cold_start": "NaN if dob missing or dob > trans_date_trans_time",
+      "operational_handling": "Saved training median; original sparse-zero-as-absent semantics; selected=True",
+      "source": "Original WP1 definition; shared WP3.1 contract; selected fitted preprocessor"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "D01",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Dataset understanding",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D02",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Six EDA analyses",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D03",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Data quality",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D04",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Temporal features",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D05",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Geographic features",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D06",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Strictly-past behavioral features",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "D07",
+      "work_package": "WP1",
+      "assigned_member": "Mostafa",
+      "requirement": "Reusable pipeline",
+      "status": "READY",
+      "evidence": "feature_groups.json; wp1_group_provenance.json; wp1_tests.xml; final_case_parity.json",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M01",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Logistic Regression baseline",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Historical classifier/optimization artifacts not all supplied; no prohibited training performed",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M02",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Random Forest",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Historical classifier/optimization artifacts not all supplied; no prohibited training performed",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M03",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Advanced model comparison",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Historical classifier/optimization artifacts not all supplied; no prohibited training performed",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M04",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Imbalance evidence/scope exception",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Additional imbalance experiments explicitly outside approved scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M05",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Optimization evidence",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Historical classifier/optimization artifacts not all supplied; no prohibited training performed",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M06",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Fair historical comparison",
+      "status": "CONDITIONALLY READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Historical classifier/optimization artifacts not all supplied; no prohibited training performed",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "M07",
+      "work_package": "WP2",
+      "assigned_member": "Raha",
+      "requirement": "Frozen operational loading",
+      "status": "READY",
+      "evidence": "Original preserved WP2 archives; wp2_historical_tests.xml; missing classifier/study qualifications retained",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R01",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Imbalanced evaluation metrics",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R02",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Error analysis",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R03",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Alert budgets",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R04",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Frozen cost/policy",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R05",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "TreeSHAP",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R06",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Controlled innovation",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Corrected complete14-feature behavioral definition; actual17-feature training and results verified",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "R07",
+      "work_package": "WP3",
+      "assigned_member": "Radmehr",
+      "requirement": "Ablation",
+      "status": "READY",
+      "evidence": "Corrected17 training record; ablation_results.csv; innovation_results.csv; final_selection.json; frozen Test evaluation",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "Corrected complete14-feature behavioral definition; actual17-feature training and results verified",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A01",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "Custom and Streamlit applications",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A02",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "CSV processing",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A03",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "Verified model integration",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A04",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "Risk assessment",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A05",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "History/filter/sort/export",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A06",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "Visualizations",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    },
+    {
+      "task": "A07",
+      "work_package": "WP4",
+      "assigned_member": "Avisa",
+      "requirement": "Integration and demonstration",
+      "status": "READY",
+      "evidence": "Current app tests; browser and same-case parity; preserved frontend styles; fresh extraction verification",
+      "verification": "Executed current/historical checks are distinguished; exact output paths in current evidence registry",
+      "remaining": "None for the implemented task scope",
+      "source": "Original internal allocation PDF; corrected WP3.1 acceptance evidence"
+    }
+  ],
+  "corrective_items": [
+    {
+      "item": "F01",
+      "requirement": "Preservation and source inventory",
+      "status": "VERIFIED",
+      "evidence": "inputs_before.json; originals_verification.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F02",
+      "requirement": "Authoritative shared feature groups",
+      "status": "VERIFIED",
+      "evidence": "feature_groups.json; wp1_group_provenance.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F03",
+      "requirement": "Superseded19 removed from active release",
+      "status": "VERIFIED",
+      "evidence": "historical_audit; active bundle inventory",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F04",
+      "requirement": "Corrected17 actual training",
+      "status": "VERIFIED",
+      "evidence": "NoBehavior.json; training.log; portable verification",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F05",
+      "requirement": "Corrected R06",
+      "status": "VERIFIED",
+      "evidence": "innovation_results.csv",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F06",
+      "requirement": "Corrected R07",
+      "status": "VERIFIED",
+      "evidence": "ablation_results.csv",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F07",
+      "requirement": "Development model reselection",
+      "status": "QUALIFIED",
+      "evidence": "final_selection.json; selection_protocol.json",
+      "qualification": "None reached90% later development recall; prespecified fallback; paired intervals include zero"
+    },
+    {
+      "item": "F08",
+      "requirement": "Calibration and policy freeze",
+      "status": "VERIFIED",
+      "evidence": "calibration_comparison.csv; operational_freeze.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F09",
+      "requirement": "Five reported cases",
+      "status": "QUALIFIED",
+      "evidence": "legacy_case_predictions.json; final_case_parity.json; identifier_and_shap_audit.json",
+      "qualification": "Exact original API payloads/history unavailable; one original rounded score not reproduced"
+    },
+    {
+      "item": "F10",
+      "requirement": "Offline/live features",
+      "status": "VERIFIED",
+      "evidence": "final_case_parity.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F11",
+      "requirement": "Risk/decision semantics",
+      "status": "VERIFIED",
+      "evidence": "app_tests.xml; browser_verification.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F12",
+      "requirement": "Six-path prediction parity",
+      "status": "VERIFIED",
+      "evidence": "browser_case_parity.json; final_case_parity.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F13",
+      "requirement": "Frozen historical Test",
+      "status": "QUALIFIED",
+      "evidence": "historical_test_evaluation.json",
+      "qualification": "Historically observed synthetic Test; no independent prospective cohort"
+    },
+    {
+      "item": "F14",
+      "requirement": "Operational integration",
+      "status": "VERIFIED",
+      "evidence": "application; operational_freeze.json",
+      "qualification": "Executed evidence documented; original contributions preserved"
+    },
+    {
+      "item": "F15",
+      "requirement": "Current documentation",
+      "status": "QUALIFIED",
+      "evidence": "claims, figures, reports, workbooks",
+      "qualification": "Participant/mentor rights, understanding and current organizer review remain external"
+    },
+    {
+      "item": "F16",
+      "requirement": "Regression and fresh packaging",
+      "status": "VERIFIED",
+      "evidence": "app_tests.xml; fresh_verification.json; final archive verification",
+      "qualification": "Final member-byte/CRC and inference checks recorded separately"
+    }
+  ]
+}

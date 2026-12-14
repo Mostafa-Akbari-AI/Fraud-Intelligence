@@ -1,0 +1,176 @@
+{
+  "selected": "NoGeo",
+  "recall_target_met": false,
+  "reason": "Prespecified development-only constrained cost rule; statistical uncertainty reported separately; no historical Test read",
+  "candidates": {
+    "Full": {
+      "calibrator": {
+        "method": "platt",
+        "coefficient": 1.0500874606389625,
+        "intercept": -2.865757040747239
+      },
+      "threshold": 0.10363729146442767,
+      "selection_metrics": {
+        "AP": 0.9377645994693125,
+        "ROC_AUC": 0.9984780483744372,
+        "Accuracy": 0.9981953634723058,
+        "Balanced_Accuracy": 0.9426762826376321,
+        "Precision": 0.8373702422145328,
+        "Recall": 0.8864468864468864,
+        "F1": 0.8612099644128114,
+        "Specificity": 0.9989056788283779,
+        "MCC": 0.8606559234221883,
+        "Brier": 0.0011669378003412961,
+        "Log_Loss": 0.005170795941944321,
+        "ECE": 0.0008472378218892222,
+        "TN": 42902,
+        "FP": 47,
+        "FN": 31,
+        "TP": 242,
+        "Cost": 295,
+        "Alerts": 289,
+        "Alert_Rate": 0.006686409698764518,
+        "Population": 43222,
+        "threshold": 0.10363729146442767
+      },
+      "feature_count": 31
+    },
+    "NoGeo": {
+      "calibrator": {
+        "method": "platt",
+        "coefficient": 1.0764528628216998,
+        "intercept": -3.2929947792027474
+      },
+      "threshold": 0.08557672005586488,
+      "selection_metrics": {
+        "AP": 0.9388954400234617,
+        "ROC_AUC": 0.9980406951698484,
+        "Accuracy": 0.9981259543750868,
+        "Balanced_Accuracy": 0.9444612176107671,
+        "Precision": 0.826530612244898,
+        "Recall": 0.8901098901098901,
+        "F1": 0.8571428571428571,
+        "Specificity": 0.9988125451116441,
+        "MCC": 0.8567965837926071,
+        "Brier": 0.0011367673363808788,
+        "Log_Loss": 0.005251894948777326,
+        "ECE": 0.0008783456142973059,
+        "TN": 42898,
+        "FP": 51,
+        "FN": 30,
+        "TP": 243,
+        "Cost": 291,
+        "Alerts": 294,
+        "Alert_Rate": 0.0068020915274628665,
+        "Population": 43222,
+        "threshold": 0.08557672005586488
+      },
+      "feature_count": 22
+    },
+    "NoTemporal": {
+      "calibrator": {
+        "method": "platt",
+        "coefficient": 1.0177613917378359,
+        "intercept": -3.72123781784328
+      },
+      "threshold": 0.20784700748268412,
+      "selection_metrics": {
+        "AP": 0.8530504862990845,
+        "ROC_AUC": 0.9972391652523902,
+        "Accuracy": 0.9968765906251446,
+        "Balanced_Accuracy": 0.8801374609309602,
+        "Precision": 0.7482014388489209,
+        "Recall": 0.7619047619047619,
+        "F1": 0.7549909255898367,
+        "Specificity": 0.9983701599571585,
+        "MCC": 0.753450754207558,
+        "Brier": 0.002138255054432737,
+        "Log_Loss": 0.008500620773366994,
+        "ECE": 0.0013543915535612825,
+        "TN": 42879,
+        "FP": 70,
+        "FN": 65,
+        "TP": 208,
+        "Cost": 590,
+        "Alerts": 278,
+        "Alert_Rate": 0.006431909675628152,
+        "Population": 43222,
+        "threshold": 0.20784700748268412
+      },
+      "feature_count": 29
+    },
+    "NoBehavior": {
+      "calibrator": {
+        "method": "platt",
+        "coefficient": 1.2560719424954658,
+        "intercept": -4.8366402803712605
+      },
+      "threshold": 0.1278667951661603,
+      "selection_metrics": {
+        "AP": 0.8929127535572374,
+        "ROC_AUC": 0.998178178275503,
+        "Accuracy": 0.997061681551062,
+        "Balanced_Accuracy": 0.931186677921177,
+        "Precision": 0.7239263803680982,
+        "Recall": 0.8644688644688645,
+        "F1": 0.7879799666110183,
+        "Specificity": 0.9979044913734895,
+        "MCC": 0.7896524430235321,
+        "Brier": 0.001699732572663878,
+        "Log_Loss": 0.006718866309680233,
+        "ECE": 0.0010194893510965532,
+        "TN": 42859,
+        "FP": 90,
+        "FN": 37,
+        "TP": 236,
+        "Cost": 386,
+        "Alerts": 326,
+        "Alert_Rate": 0.007542455231132294,
+        "Population": 43222,
+        "threshold": 0.1278667951661603
+      },
+      "feature_count": 17
+    }
+  },
+  "selection_protocol_sha256": "2627ce94c95f17898709f00f485a977236dfdec5d02584301e795b63c76a07f3",
+  "selection_source_sha256": "1ca691d813847b5ef530010f835c4095c8b03aa3a655d67836735c97b883cca3",
+  "status": "FROZEN_BEFORE_HISTORICAL_TEST_EVALUATION",
+  "paired_block_bootstrap": {
+    "replicates": 500,
+    "block_days": 7,
+    "seed": 42,
+    "intervals": {
+      "AP": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -0.0018371537032296382,
+        "upper_95": 0.003902477905833198
+      },
+      "Recall": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -0.015426249008723233,
+        "upper_95": 0.01473748473748472
+      },
+      "Precision": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -0.02263680939802368,
+        "upper_95": 0.0
+      },
+      "F1": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -0.01208526218562014,
+        "upper_95": 0.0037578453830884287
+      },
+      "Cost": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -30.525,
+        "upper_95": 26.049999999999955
+      },
+      "Alert_Rate": {
+        "difference": "NoGeo minus Full",
+        "lower_95": -6.278853299196031e-05,
+        "upper_95": 0.00029955676825317183
+      }
+    },
+    "interpretation": "Descriptive dependent-data uncertainty on historical development; not independent prospective proof"
+  }
+}

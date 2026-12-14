@@ -1,0 +1,189 @@
+{
+  "status": "PASS",
+  "freeze": {
+    "status": "FROZEN",
+    "candidate": "NoGeo",
+    "feature_count": 22,
+    "feature_order": [
+      "merchant",
+      "category",
+      "amt",
+      "gender",
+      "job",
+      "seconds_since_previous",
+      "tx_count_prev_1h",
+      "tx_count_prev_24h",
+      "tx_count_prev_7d",
+      "amt_mean_prev_30d",
+      "amt_deviation_prev_30d",
+      "amt_ratio_prev_30d",
+      "amt_count_prev_30d",
+      "amt_std_prev_30d",
+      "amt_zscore_prev_30d",
+      "amt_median_prev_30d",
+      "amount_vs_card_median",
+      "amt_to_category_ratio",
+      "amt_to_job_ratio",
+      "hour",
+      "day_of_week",
+      "age"
+    ],
+    "model_sha256": "7ad1d8b7c07395babd0faef62d5aa1c3d868473612f236f36951551f4ea550a4",
+    "preprocessing_sha256": "b0a320ec8b16d74304b0938cc8355a02c5100c143052f9be233e8490d52a60f7",
+    "calibrator_sha256": "288c7d5ae9a43e01208e5ce82b3809a151969d260ee767eaf8d25257d60fa0ee",
+    "policy_sha256": "a69b7d72f95bc3a2fbe95369649b342a56de59aa24c04e86419329d16ff250b0",
+    "threshold": 0.08557672005586488,
+    "calibration": "platt",
+    "validation_portable_parity": {
+      "rows": 259335,
+      "mismatches": 0,
+      "max_abs_error": 0.0
+    },
+    "selection_sha256": "1ed305067948f70ea65c531f28a0d95d6db645f5058a9d65fbde4aebc8fff009"
+  },
+  "metrics": {
+    "AP": 0.9370433883465394,
+    "ROC_AUC": 0.9989139094890088,
+    "Accuracy": 0.9986252044648465,
+    "Balanced_Accuracy": 0.9544959154718645,
+    "Precision": 0.7736821244550138,
+    "Recall": 0.91002331002331,
+    "F1": 0.8363324764353042,
+    "Specificity": 0.998968520920419,
+    "MCC": 0.8384232822371438,
+    "Brier": 0.0007080570702123548,
+    "Log_Loss": 0.0030135174291279405,
+    "ECE": 0.00031295225423171735,
+    "TN": 553003,
+    "FP": 571,
+    "FN": 193,
+    "TP": 1952,
+    "Cost": 2115,
+    "Alerts": 2523,
+    "Alert_Rate": 0.004540064313079092,
+    "Population": 555719,
+    "threshold": 0.08557672005586488
+  },
+  "native_portable_parity": {
+    "rows": 555719,
+    "mismatches": 0,
+    "max_abs_error": 0.0
+  },
+  "confidence_intervals": {
+    "method": "200 moving seven-day block bootstrap replicates, seed42, percentile95%; fixed model/calibration/threshold; descriptive historically observed synthetic Test",
+    "replicates": 200,
+    "values": {
+      "AP": {
+        "lower_95": 0.9220959193300582,
+        "upper_95": 0.9479791013209713
+      },
+      "ROC_AUC": {
+        "lower_95": 0.9983622173746677,
+        "upper_95": 0.9992994611126892
+      },
+      "Accuracy": {
+        "lower_95": 0.9984446509869295,
+        "upper_95": 0.9988118394544128
+      },
+      "Balanced_Accuracy": {
+        "lower_95": 0.9435890636479164,
+        "upper_95": 0.9632404067239948
+      },
+      "Precision": {
+        "lower_95": 0.7415939538697806,
+        "upper_95": 0.7970112045287063
+      },
+      "Recall": {
+        "lower_95": 0.8881704922272874,
+        "upper_95": 0.9275697421756024
+      },
+      "F1": {
+        "lower_95": 0.8149727380562563,
+        "upper_95": 0.8530842680287689
+      },
+      "Specificity": {
+        "lower_95": 0.9988142711059068,
+        "upper_95": 0.9990821721738119
+      },
+      "MCC": {
+        "lower_95": 0.8172315567588196,
+        "upper_95": 0.8547934298809665
+      },
+      "Cost": {
+        "lower_95": 1752.875,
+        "upper_95": 2518.1
+      },
+      "Alert_Rate": {
+        "lower_95": 0.003781132365375656,
+        "upper_95": 0.005290027883700765
+      },
+      "Brier": {
+        "lower_95": 0.0005607939331080868,
+        "upper_95": 0.0008670095828749902
+      },
+      "Log_Loss": {
+        "lower_95": 0.0024043767021319933,
+        "upper_95": 0.0036693137913082945
+      },
+      "ECE": {
+        "lower_95": 0.00022282191681871426,
+        "upper_95": 0.00047618481522159053
+      }
+    }
+  },
+  "previous_release_comparison": {
+    "population": 555719,
+    "same_labels": true,
+    "previous": {
+      "AP": 0.9365184358491718,
+      "ROC_AUC": 0.9988733394691767,
+      "Accuracy": 0.9989077213483794,
+      "Balanced_Accuracy": 0.9458142348281697,
+      "Precision": 0.8358078602620087,
+      "Recall": 0.8923076923076924,
+      "F1": 0.8631341600901916,
+      "Specificity": 0.9993207773486471,
+      "MCC": 0.8630515162412467,
+      "Brier": 0.0006987135547360049,
+      "Log_Loss": 0.002958465284289863,
+      "ECE": 0.00023269306694791007,
+      "TN": 553198,
+      "FP": 376,
+      "FN": 231,
+      "TP": 1914,
+      "Cost": 2224,
+      "Alerts": 2290,
+      "Alert_Rate": 0.004120787664269172,
+      "Population": 555719,
+      "threshold": 0.1661321229145186
+    },
+    "corrective": {
+      "AP": 0.9370433883465394,
+      "ROC_AUC": 0.9989139094890088,
+      "Accuracy": 0.9986252044648465,
+      "Balanced_Accuracy": 0.9544959154718645,
+      "Precision": 0.7736821244550138,
+      "Recall": 0.91002331002331,
+      "F1": 0.8363324764353042,
+      "Specificity": 0.998968520920419,
+      "MCC": 0.8384232822371438,
+      "Brier": 0.0007080570702123548,
+      "Log_Loss": 0.0030135174291279405,
+      "ECE": 0.00031295225423171735,
+      "TN": 553003,
+      "FP": 571,
+      "FN": 193,
+      "TP": 1952,
+      "Cost": 2115,
+      "Alerts": 2523,
+      "Alert_Rate": 0.004540064313079092,
+      "Population": 555719,
+      "threshold": 0.08557672005586488
+    },
+    "selection_note": "Post-freeze descriptive Test comparison only; not a model-selection input"
+  },
+  "raw_score_sha256": "33b27d3a0e08cc99807f17a19718745b6697a970015a8d6f1855fb466face883",
+  "calibrated_score_sha256": "e0f9a69f9fe7021152a3e25cfa81ba99978932ebf63b3fd0cf46ad407b111057",
+  "test_sha256": "1dafc29b56b94d530feecc2e75c858670f39de7b81f23801e3a5d32cc7bdd2d2",
+  "test_labels_sha256": "e88a6a88f3c01446460cc5560b6c1b8bfeb46cfc436fe9a5ec362fbe7226c048"
+}

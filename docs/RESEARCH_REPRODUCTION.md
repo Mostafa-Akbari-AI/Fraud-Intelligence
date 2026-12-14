@@ -1,0 +1,3 @@
+# Research reproduction
+
+Application startup never fits models or downloads datasets. The separate scientific documentation ZIP includes corrected17 native/portable/preprocessing artifacts, saved predictions, training log/configuration, selection program, frozen identities and current result tables. Full research replay requires the original hash-identified prepared-data snapshots and valid reused checkpoints preserved in the original WP1/WP2/WP3 archives. The archive is not a reconstruction of missing original raw CSVs. See [reproducibility report](../REPRODUCIBILITY_REPORT.md) and [source provenance](../SOURCE_PROVENANCE.json). The obsolete restore_research.py helper is not part of this release.

@@ -1,0 +1,22 @@
+{
+  "Fraud_Intelligence_Data_Engineering_Final.zip": {
+    "bytes": 255944680,
+    "sha256": "f7afaed6b83f5fa3803a3a388d5e2a692db64a84622a911eb07009cbc89a6bb7"
+  },
+  "Fraud_Intelligence_Evaluation_Final.zip": {
+    "bytes": 45666548,
+    "sha256": "ac2b8f8c6a7aa217c1e95eba141b47e054d501f46a4ff78aa89177bf8bfc2373"
+  },
+  "Fraud_Intelligence_ML_Merge_Ready.zip": {
+    "bytes": 571667133,
+    "sha256": "50f478c3a455c460486e51076f578be385840159be899682d5162402a57406f5"
+  },
+  "Fraud_Intelligence_WP4_Integration_Handoff.zip": {
+    "bytes": 41430757,
+    "sha256": "db88a585ce4149734eb9f1c102bc08e2c008927dde1e0475a6c74f83824a38d4"
+  },
+  "iWISE_Challenge13_Team_Task_Assignment_Final.pdf": {
+    "bytes": 60894,
+    "sha256": "0f66f316db521ae0d8d02c32b21576f17f6d9fb1a747ebf317a6ec9a0f0d733b"
+  }
+}

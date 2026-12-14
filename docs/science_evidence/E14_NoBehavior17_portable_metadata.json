@@ -1,0 +1,29 @@
+{
+  "model": "Corrected XGBoost NoBehavior17",
+  "feature_count": 17,
+  "features": [
+    "merchant",
+    "category",
+    "amt",
+    "gender",
+    "city",
+    "state",
+    "lat",
+    "long",
+    "city_pop",
+    "job",
+    "merch_lat",
+    "merch_long",
+    "zip_category",
+    "hour",
+    "day_of_week",
+    "distance_km",
+    "age"
+  ],
+  "native_model_sha256": "b84dead0ca33aef20f07b653cdb52bd795a652acdb9fe1518bcd21fd524f8d31",
+  "model_sha256": "dcf47b93f0d8878d4153c3f5fd6b1d65b140288487e73a53427e38663695a215",
+  "preprocessing_sha256": "37c56616c46f645ee807ce6726faf1ee7417e9b043d61fd7a3384ec583651cdf",
+  "training_record": "NoBehavior.json",
+  "active_operational_model": false,
+  "scope": "Valid corrected R06/R07 and candidate research checkpoint; obsolete 19-feature variant excluded"
+}

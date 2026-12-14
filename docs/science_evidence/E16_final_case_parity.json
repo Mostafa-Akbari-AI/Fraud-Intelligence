@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "case": 3,
+      "feature_mismatches": [],
+      "native_probability": 0.9996316432952881,
+      "portable_probability": 0.9996316432952881,
+      "api_raw": 0.9996316432952881,
+      "api_calibrated": 0.9946085711471757,
+      "decision": 1,
+      "risk": "Critical",
+      "shap_additivity_error": 1.9073486328125e-06,
+      "context_status": "provided_history_context",
+      "cold_api_calibrated": 0.008679319188767845,
+      "cold_api_risk": "Low",
+      "cold_api_decision": 0
+    },
+    {
+      "case": 4,
+      "feature_mismatches": [],
+      "native_probability": 0.998868465423584,
+      "portable_probability": 0.998868465423584,
+      "api_raw": 0.998868465423584,
+      "api_calibrated": 0.9821657102407393,
+      "decision": 1,
+      "risk": "Critical",
+      "shap_additivity_error": 4.76837158203125e-06,
+      "context_status": "provided_history_context",
+      "cold_api_calibrated": 0.0630354171985219,
+      "cold_api_risk": "Medium",
+      "cold_api_decision": 0
+    },
+    {
+      "case": 5,
+      "feature_mismatches": [],
+      "native_probability": 0.9996364116668701,
+      "portable_probability": 0.9996364116668701,
+      "api_raw": 0.9996364116668701,
+      "api_calibrated": 0.994683289495273,
+      "decision": 1,
+      "risk": "Critical",
+      "shap_additivity_error": 5.7220458984375e-06,
+      "context_status": "provided_history_context",
+      "cold_api_calibrated": 0.000458654593567212,
+      "cold_api_risk": "Low",
+      "cold_api_decision": 0
+    },
+    {
+      "case": 1,
+      "feature_mismatches": [],
+      "native_probability": 0.9999703168869019,
+      "portable_probability": 0.9999703168869019,
+      "api_raw": 0.9999703168869019,
+      "api_calibrated": 0.9996399550055772,
+      "decision": 1,
+      "risk": "Critical",
+      "shap_additivity_error": 1.430511474609375e-05,
+      "context_status": "provided_history_context",
+      "cold_api_calibrated": 0.018022007095767654,
+      "cold_api_risk": "Low",
+      "cold_api_decision": 0
+    },
+    {
+      "case": 2,
+      "feature_mismatches": [],
+      "native_probability": 0.525613009929657,
+      "portable_probability": 0.525613009929657,
+      "api_raw": 0.525613009929657,
+      "api_calibrated": 0.03982528046223806,
+      "decision": 0,
+      "risk": "Low",
+      "shap_additivity_error": 3.725290298461914e-08,
+      "context_status": "provided_history_context",
+      "cold_api_calibrated": 0.17635185367585868,
+      "cold_api_risk": "High",
+      "cold_api_decision": 1
+    }
+  ],
+  "representative_count": 11,
+  "tolerance": {
+    "feature_relative": 1e-10,
+    "feature_absolute": 1e-08,
+    "probability_absolute": 1e-07
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "features": 17,
+  "validation_rows": 259335,
+  "native_portable_mismatches": 0,
+  "max_abs_error": 0.0,
+  "reported_cases": [
+    {
+      "case": 1,
+      "cold_full_no_behavior17_probability_equal": true
+    },
+    {
+      "case": 2,
+      "cold_full_no_behavior17_probability_equal": true
+    },
+    {
+      "case": 3,
+      "cold_full_no_behavior17_probability_equal": true
+    },
+    {
+      "case": 4,
+      "cold_full_no_behavior17_probability_equal": true
+    },
+    {
+      "case": 5,
+      "cold_full_no_behavior17_probability_equal": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "source": "Actual clean installation candidate extraction; setup.bat executed successfully with new environment",
+  "launchers": [
+    {
+      "launcher": "start.bat",
+      "status": "PASS",
+      "http_health": true,
+      "native_portable_api_max_error": 0.0,
+      "actual_shap": true,
+      "static_frontend_http": 200
+    },
+    {
+      "launcher": "start_demo.bat",
+      "status": "PASS",
+      "http_health": true,
+      "native_portable_api_max_error": 0.0,
+      "actual_shap": true,
+      "static_frontend_http": 200
+    },
+    {
+      "launcher": "start_streamlit.bat",
+      "status": "PASS",
+      "http_health": true,
+      "actual_streamlit_script_exceptions": 0
+    }
+  ],
+  "current_tests": 59,
+  "native_portable_probability_error": 0.0,
+  "candidate_sha256": "ca3fde342f96e7ea6e91d777f6e7960e4fd1a0fda3a6ffca057733bc2dcc6804",
+  "final_archive_scope": "Final packaging must verify unchanged runtime member hashes and smoke actual final extraction. Documentation-only additions follow this installation check."
+}

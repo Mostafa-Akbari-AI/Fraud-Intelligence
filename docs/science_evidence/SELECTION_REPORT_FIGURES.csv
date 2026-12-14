@@ -1,0 +1,6 @@
+report_number,file,caption,section
+1,diagrams/offline_research.png,All four candidates share stopping membership and four later chronological calibration/selection roles. No calibrator refit follows method selection.,10 Chronological research and selection protocol
+2,figures/innovation_comparison.png,Corrected Base17 versus Full31 states on the same final Validation third. Conditions differing only by threshold reuse the same fitted predictions.,12 Corrected R06 innovation experiments
+3,figures/ablation_comparison.png,"Valid Full31, NoGeo22, NoTemporal29 and corrected NoBehavior17. Earlier 19-feature results are excluded.",13 Corrected R07 feature ablations
+4,diagrams/calibration_policy.png,"Raw p, saved calibration and backend decision q >= threshold are separate steps. TreeSHAP does not decompose the calibrated probability.",15 Calibration and frozen decision policy
+5,figures/operational_comparison.png,Candidate policies on the same later development population. The recall target is shown rather than silently treated as met.,16 Paired uncertainty and temporal robustness

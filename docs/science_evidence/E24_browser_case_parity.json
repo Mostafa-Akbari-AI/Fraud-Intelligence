@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "custom_ui": [
+    {
+      "role": "Low",
+      "calibrated_probability": 2.769656269101846e-07,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "High",
+      "calibrated_probability": 0.5009314262449956,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "Critical",
+      "calibrated_probability": 0.9972195896928012,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "Medium",
+      "calibrated_probability": 0.05976563457720516,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "reported_3",
+      "calibrated_probability": 0.9946085711471757,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "reported_4",
+      "calibrated_probability": 0.9821657102407393,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "FN",
+      "calibrated_probability": 0.010772283851041497,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "FP",
+      "calibrated_probability": 0.3487822996745153,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "reported_5",
+      "calibrated_probability": 0.994683289495273,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "TP",
+      "calibrated_probability": 0.9987838081871024,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "reported_1",
+      "calibrated_probability": 0.9996399550055772,
+      "display_matches_backend": true,
+      "prediction": 1
+    },
+    {
+      "role": "TN",
+      "calibrated_probability": 1.2226934259814646e-06,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08556375234654368,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "reported_2",
+      "calibrated_probability": 0.03982528046223806,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08553974490541628,
+      "display_matches_backend": true,
+      "prediction": 0
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08548743943319828,
+      "display_matches_backend": true,
+      "prediction": 0
+    }
+  ],
+  "streamlit": [
+    {
+      "role": "Low",
+      "calibrated_probability": 2.769656269101846e-07,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "High",
+      "calibrated_probability": 0.5009314262449956,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "Critical",
+      "calibrated_probability": 0.9972195896928012,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "Medium",
+      "calibrated_probability": 0.05976563457720516,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "reported_3",
+      "calibrated_probability": 0.9946085711471757,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "reported_4",
+      "calibrated_probability": 0.9821657102407393,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "FN",
+      "calibrated_probability": 0.010772283851041497,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "FP",
+      "calibrated_probability": 0.3487822996745153,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "reported_5",
+      "calibrated_probability": 0.994683289495273,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "TP",
+      "calibrated_probability": 0.9987838081871024,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "reported_1",
+      "calibrated_probability": 0.9996399550055772,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "TN",
+      "calibrated_probability": 1.2226934259814646e-06,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08556375234654368,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "reported_2",
+      "calibrated_probability": 0.03982528046223806,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08553974490541628,
+      "matches_native_portable_api_ui": true
+    },
+    {
+      "role": "near_threshold",
+      "calibrated_probability": 0.08548743943319828,
+      "matches_native_portable_api_ui": true
+    }
+  ],
+  "errors": [],
+  "probability_tolerance": 1e-07,
+  "note": "Canonical reconstructions are distinguished from unavailable original API payloads; representative DOB reconstruction is documented separately."
+}

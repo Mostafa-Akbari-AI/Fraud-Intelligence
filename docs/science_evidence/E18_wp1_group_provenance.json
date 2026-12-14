@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "original_submission_matches": [
+    {
+      "source": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\wp1_source\\Fraud_Intelligence_Data_Engineering_Final\\src\\pipeline.py",
+      "archive_member": "Fraud_Intelligence_Data_Engineering_Final/src/pipeline.py",
+      "sha256": "38b3320595cc6054eeef8b76ae2ea06628e753066ea2d75034ce5fa315d19676",
+      "byte_identical_to_original_submission": true
+    },
+    {
+      "source": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\wp1_source\\Fraud_Intelligence_Data_Engineering_Final\\src\\behavioral_features.py",
+      "archive_member": "Fraud_Intelligence_Data_Engineering_Final/src/behavioral_features.py",
+      "sha256": "703f52e731896e82510e2867bf057b1f709f3b34f29aa2ce845a0945df275c69",
+      "byte_identical_to_original_submission": true
+    }
+  ],
+  "geographic_group": [
+    "city",
+    "state",
+    "zip_category",
+    "lat",
+    "long",
+    "city_pop",
+    "merch_lat",
+    "merch_long",
+    "distance_km"
+  ],
+  "temporal_group": [
+    "hour",
+    "day_of_week"
+  ],
+  "behavioral_count": 14,
+  "corrected_no_behavior_count": 17
+}

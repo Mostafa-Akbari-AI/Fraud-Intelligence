@@ -1,0 +1,323 @@
+[
+  {
+    "number": 1,
+    "authors": [
+      "Andrea Dal Pozzolo",
+      "Giacomo Boracchi",
+      "Olivier Caelen",
+      "Cesare Alippi",
+      "Gianluca Bontempi"
+    ],
+    "title": "Credit Card Fraud Detection: A Realistic Modeling and a Novel Learning Strategy",
+    "year": 2018,
+    "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+    "doi": "10.1109/TNNLS.2017.2736643",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28920909/",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "1, 2, 27",
+    "qualification": ""
+  },
+  {
+    "number": 2,
+    "authors": [
+      "Haibo He",
+      "E.A. Garcia"
+    ],
+    "title": "Learning from Imbalanced Data",
+    "year": 2009,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "doi": "10.1109/TKDE.2008.239",
+    "url": "https://doi.org/10.1109/tkde.2008.239",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "1, 2, 11",
+    "qualification": ""
+  },
+  {
+    "number": 3,
+    "authors": [
+      "C. Whitrow",
+      "D. J. Hand",
+      "P. Juszczak",
+      "D. Weston",
+      "N. M. Adams"
+    ],
+    "title": "Transaction aggregation as a strategy for credit card fraud detection",
+    "year": 2009,
+    "venue": "Data Mining and Knowledge Discovery",
+    "doi": "10.1007/s10618-008-0116-z",
+    "url": "https://doi.org/10.1007/s10618-008-0116-z",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 6, 17",
+    "qualification": "2009 volume 18 print issue; first online publication was 2008"
+  },
+  {
+    "number": 4,
+    "authors": [
+      "Leo Breiman"
+    ],
+    "title": "Random Forests",
+    "year": 2001,
+    "venue": "Machine Learning",
+    "doi": "10.1023/A:1010933404324",
+    "url": "https://link.springer.com/article/10.1023/A:1010933404324",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 10",
+    "qualification": ""
+  },
+  {
+    "number": 5,
+    "authors": [
+      "Jerome H. Friedman"
+    ],
+    "title": "Greedy function approximation: A gradient boosting machine.",
+    "year": 2001,
+    "venue": "The Annals of Statistics",
+    "doi": "10.1214/aos/1013203451",
+    "url": "https://doi.org/10.1214/aos/1013203451",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 10",
+    "qualification": ""
+  },
+  {
+    "number": 6,
+    "authors": [
+      "Tianqi Chen",
+      "Carlos Guestrin"
+    ],
+    "title": "XGBoost: A Scalable Tree Boosting System",
+    "year": 2016,
+    "venue": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "doi": "10.1145/2939672.2939785",
+    "url": "https://www.kdd.org/kdd2016/papers/files/rfp0697-chenAemb.pdf",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 10, 11",
+    "qualification": "Crossref main-title field is abbreviated; full title verified on original paper"
+  },
+  {
+    "number": 7,
+    "authors": [
+      "Guolin Ke",
+      "Qi Meng",
+      "Thomas Finley",
+      "Taifeng Wang",
+      "Wei Chen",
+      "Weidong Ma",
+      "Qiwei Ye",
+      "Tie-Yan Liu"
+    ],
+    "title": "LightGBM: A Highly Efficient Gradient Boosting Decision Tree",
+    "year": 2017,
+    "venue": "Advances in Neural Information Processing Systems 30",
+    "doi": "",
+    "url": "https://papers.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html",
+    "verification": "Primary or academic source page inspected",
+    "sections": "2, 10",
+    "qualification": ""
+  },
+  {
+    "number": 8,
+    "authors": [
+      "Liudmila Prokhorenkova",
+      "Gleb Gusev",
+      "Aleksandr Vorobev",
+      "Anna Veronika Dorogush",
+      "Andrey Gulin"
+    ],
+    "title": "CatBoost: unbiased boosting with categorical features",
+    "year": 2018,
+    "venue": "Advances in Neural Information Processing Systems 31",
+    "doi": "",
+    "url": "https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html",
+    "verification": "Primary or academic source page inspected",
+    "sections": "2, 10",
+    "qualification": ""
+  },
+  {
+    "number": 9,
+    "authors": [
+      "Takaya Saito",
+      "Marc Rehmsmeier"
+    ],
+    "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+    "year": 2015,
+    "venue": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0118432",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "1, 2, 14, 15",
+    "qualification": ""
+  },
+  {
+    "number": 10,
+    "authors": [
+      "John C. Platt"
+    ],
+    "title": "Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods",
+    "year": 1999,
+    "venue": "Author manuscript for Advances in Large Margin Classifiers",
+    "doi": "",
+    "url": "https://home.cs.colorado.edu/~mozer/Teaching/syllabi/6622/papers/Platt1999.pdf",
+    "verification": "Primary or academic source page inspected",
+    "sections": "2, 12",
+    "qualification": "Manuscript dated 26 March 1999; no DOI asserted"
+  },
+  {
+    "number": 11,
+    "authors": [
+      "Alexandru Niculescu-Mizil",
+      "Rich Caruana"
+    ],
+    "title": "Predicting good probabilities with supervised learning",
+    "year": 2005,
+    "venue": "Proceedings of the 22nd international conference on Machine learning  - ICML '05",
+    "doi": "10.1145/1102351.1102430",
+    "url": "https://www.cs.cornell.edu/~alexn/papers/calibration.icml05.crc.rev3.pdf",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 12",
+    "qualification": ""
+  },
+  {
+    "number": 12,
+    "authors": [
+      "Bianca Zadrozny",
+      "Charles Elkan"
+    ],
+    "title": "Transforming classifier scores into accurate multiclass probability estimates",
+    "year": 2002,
+    "venue": "Proceedings of the eighth ACM SIGKDD international conference on Knowledge discovery and data mining",
+    "doi": "10.1145/775047.775151",
+    "url": "https://www.cs.columbia.edu/~djhsu/ML/handouts/zadrozny2002kdd.pdf",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 12",
+    "qualification": ""
+  },
+  {
+    "number": 13,
+    "authors": [
+      "Charles Elkan"
+    ],
+    "title": "The Foundations of Cost-Sensitive Learning",
+    "year": 2001,
+    "venue": "Proceedings of IJCAI",
+    "doi": "",
+    "url": "https://ijcai.org/proceedings/2001/133",
+    "verification": "Primary or academic source page inspected",
+    "sections": "2, 13",
+    "qualification": "Page-range disagreement between indexes omitted"
+  },
+  {
+    "number": 14,
+    "authors": [
+      "Scott M. Lundberg",
+      "Su-In Lee"
+    ],
+    "title": "A Unified Approach to Interpreting Model Predictions",
+    "year": 2017,
+    "venue": "Advances in Neural Information Processing Systems 30",
+    "doi": "",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html",
+    "verification": "Primary or academic source page inspected",
+    "sections": "2, 19, 20, 21",
+    "qualification": ""
+  },
+  {
+    "number": 15,
+    "authors": [
+      "Scott M. Lundberg",
+      "Gabriel Erion",
+      "Hugh Chen",
+      "Alex DeGrave",
+      "Jordan M. Prutkin",
+      "Bala Nair",
+      "Ronit Katz",
+      "Jonathan Himmelfarb",
+      "Nisha Bansal",
+      "Su-In Lee"
+    ],
+    "title": "From local explanations to global understanding with explainable AI for trees",
+    "year": 2020,
+    "venue": "Nature Machine Intelligence",
+    "doi": "10.1038/s42256-019-0138-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32607472/",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 19, 20, 21",
+    "qualification": ""
+  },
+  {
+    "number": 16,
+    "authors": [
+      "Niklas Bussmann",
+      "Paolo Giudici",
+      "Dimitri Marinelli",
+      "Jochen Papenbrock"
+    ],
+    "title": "Explainable AI in Fintech Risk Management",
+    "year": 2020,
+    "venue": "Frontiers in Artificial Intelligence",
+    "doi": "10.3389/frai.2020.00026",
+    "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2020.00026/full",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 19, 27",
+    "qualification": "Credit-risk literature context; not evidence of this project having real-bank evaluation"
+  },
+  {
+    "number": 17,
+    "authors": [
+      "Takuya Akiba",
+      "Shotaro Sano",
+      "Toshihiko Yanase",
+      "Takeru Ohta",
+      "Masanori Koyama"
+    ],
+    "title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+    "year": 2019,
+    "venue": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining",
+    "doi": "10.1145/3292500.3330701",
+    "url": "https://github.com/optuna/optuna/blob/master/CITATION.cff",
+    "verification": "Crossref metadata plus publisher/author/academic source inspection",
+    "sections": "2, 11",
+    "qualification": "Full title verified with official software citation and author preprint"
+  },
+  {
+    "number": 18,
+    "authors": [
+      "namebrandon"
+    ],
+    "title": "Sparkov Data Generation",
+    "year": "n.d.",
+    "venue": "GitHub repository",
+    "doi": "",
+    "url": "https://github.com/namebrandon/Sparkov_Data_Generation",
+    "verification": "Primary or academic source page inspected",
+    "sections": "3, 27",
+    "qualification": "Generator repository describes synthetic transactions; its MIT licence does not establish the downstream dataset licence"
+  },
+  {
+    "number": 19,
+    "authors": [
+      "kartik2112"
+    ],
+    "title": "Credit Card Transactions Fraud Detection Dataset",
+    "year": "n.d.",
+    "venue": "Kaggle dataset listing",
+    "doi": "",
+    "url": "https://www.kaggle.com/datasets/kartik2112/fraud-detection",
+    "verification": "Primary or academic source page inspected",
+    "sections": "3, 27",
+    "qualification": "Listing URL/title verified; no readable body available. CC0 and upstream revision remain claims of supplied WP1 documents, not independently confirmed here"
+  },
+  {
+    "number": 20,
+    "authors": [
+      "iWISE"
+    ],
+    "title": "AI and Web Programming Challenge",
+    "year": 2026,
+    "venue": "Official competition website",
+    "doi": "",
+    "url": "https://iwise.org/categories/itech-category/ai-web-programming-challenge/",
+    "verification": "Primary or academic source page inspected",
+    "sections": "28",
+    "qualification": "Reviewed 11 December 2026; deadline announced separately; presentation timing wording is internally inconsistent and needs organizer confirmation"
+  }
+]
