@@ -1,0 +1,37 @@
+trans_date_trans_time,cc_num,merchant,category,amt,gender,city,state,zip,lat,long,city_pop,job,dob,trans_num,merch_lat,merch_long
+2020-04-01 08:00:00,100000000009,fraud_Kirlin and Sons,personal_care,25.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,hist_c_001,33.986391,-81.200714
+2020-05-28 10:15:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,40.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,hist_a_001,36.011293,-82.048315
+2020-06-15 14:20:00,100000000010,"fraud_Heller, Gutmann and Zieme",grocery_pos,60.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,hist_a_002,36.12,-81.45
+2020-06-19 09:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,107.23,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,hist_b_001,49.159047,-118.186462
+2020-06-20 18:00:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,80.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,hist_a_003,36.05,-81.3
+2020-06-21 11:44:25,100000000010,fraud_Kirlin and Sons,personal_care,100.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,hist_a_004,36.09,-81.2
+2020-06-21 12:14:25,100000000010,"fraud_Rippin, Kub and Mann",misc_net,1800.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_001,36.011293,-82.048315
+2020-06-21 12:14:25,100000000010,"fraud_Rippin, Kub and Mann",misc_net,800.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_007,36.011293,-82.048315
+2020-06-21 12:14:25,100000000010,"fraud_Rippin, Kub and Mann",misc_net,80.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_013,36.011293,-82.048315
+2020-06-21 12:14:25,100000000010,"fraud_Rippin, Kub and Mann",misc_net,2000.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_019,36.011293,-82.048315
+2020-06-21 12:14:25,100000000010,"fraud_Rippin, Kub and Mann",misc_net,300.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_025,36.011293,-82.048315
+2020-06-21 13:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,20.0,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,ui_demo_002,48.95,-118.1
+2020-06-21 13:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,1200.0,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,ui_demo_008,48.95,-118.1
+2020-06-21 13:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,150.0,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,ui_demo_014,48.95,-118.1
+2020-06-21 13:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,3500.0,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,ui_demo_020,48.95,-118.1
+2020-06-21 13:00:00,100000000007,"fraud_Heller, Gutmann and Zieme",grocery_pos,500.0,F,Orient,WA,99160,48.8878,-118.2105,149,Special educational needs teacher,1978-06-21,ui_demo_026,48.95,-118.1
+2020-06-21 23:15:10,100000000008,fraud_Sporer-Keebler,personal_care,80.0,M,Hoboken,NJ,07030,40.7439,-74.0324,58000,Mechanical engineer,1990-07-15,ui_demo_003,40.758,-73.9855
+2020-06-21 23:15:10,100000000008,fraud_Sporer-Keebler,personal_care,2000.0,M,Hoboken,NJ,07030,40.7439,-74.0324,58000,Mechanical engineer,1990-07-15,ui_demo_009,40.758,-73.9855
+2020-06-21 23:15:10,100000000008,fraud_Sporer-Keebler,personal_care,300.0,M,Hoboken,NJ,07030,40.7439,-74.0324,58000,Mechanical engineer,1990-07-15,ui_demo_015,40.758,-73.9855
+2020-06-21 23:15:10,100000000008,fraud_Sporer-Keebler,personal_care,2.0,M,Hoboken,NJ,07030,40.7439,-74.0324,58000,Mechanical engineer,1990-07-15,ui_demo_021,40.758,-73.9855
+2020-06-21 23:15:10,100000000008,fraud_Sporer-Keebler,personal_care,800.0,M,Hoboken,NJ,07030,40.7439,-74.0324,58000,Mechanical engineer,1990-07-15,ui_demo_027,40.758,-73.9855
+2020-06-22 01:05:00,100000000009,fraud_Kirlin and Sons,personal_care,150.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,ui_demo_004,33.99,-81.15
+2020-06-22 01:05:00,100000000009,fraud_Kirlin and Sons,personal_care,3500.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,ui_demo_010,33.99,-81.15
+2020-06-22 01:05:00,100000000009,fraud_Kirlin and Sons,personal_care,500.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,ui_demo_016,33.99,-81.15
+2020-06-22 01:05:00,100000000009,fraud_Kirlin and Sons,personal_care,20.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,ui_demo_022,33.99,-81.15
+2020-06-22 01:05:00,100000000009,fraud_Kirlin and Sons,personal_care,1200.0,M,Columbia,SC,29209,33.9659,-80.9355,333497,Mechanical engineer,1968-03-19,ui_demo_028,33.99,-81.15
+2020-06-22 02:30:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,300.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_005,36.02,-81.5
+2020-06-22 02:30:00,100000000011,fraud_Johnston-Casper,travel,500.0,M,Mesick,MI,49668,44.2529,-85.017,1126,Furniture designer,1955-07-06,ui_demo_006,44.31,-85.1
+2020-06-22 02:30:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,2.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_011,36.02,-81.5
+2020-06-22 02:30:00,100000000011,fraud_Johnston-Casper,travel,20.0,M,Mesick,MI,49668,44.2529,-85.017,1126,Furniture designer,1955-07-06,ui_demo_012,44.31,-85.1
+2020-06-22 02:30:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,800.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_017,36.02,-81.5
+2020-06-22 02:30:00,100000000011,fraud_Johnston-Casper,travel,1200.0,M,Mesick,MI,49668,44.2529,-85.017,1126,Furniture designer,1955-07-06,ui_demo_018,44.31,-85.1
+2020-06-22 02:30:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,80.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_023,36.02,-81.5
+2020-06-22 02:30:00,100000000011,fraud_Johnston-Casper,travel,150.0,M,Mesick,MI,49668,44.2529,-85.017,1126,Furniture designer,1955-07-06,ui_demo_024,44.31,-85.1
+2020-06-22 02:30:00,100000000010,"fraud_Rippin, Kub and Mann",misc_net,2000.0,F,Moravian Falls,NC,28654,36.0788,-81.1781,3495,"Psychologist, counselling",1988-03-09,ui_demo_029,36.02,-81.5
+2020-06-22 02:30:00,100000000011,fraud_Johnston-Casper,travel,3500.0,M,Mesick,MI,49668,44.2529,-85.017,1126,Furniture designer,1955-07-06,ui_demo_030,44.31,-85.1

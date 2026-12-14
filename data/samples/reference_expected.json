@@ -1,0 +1,122 @@
+[
+  {
+    "transaction_id": "ui_demo_001",
+    "raw_probability": 0.30097514390945435
+  },
+  {
+    "transaction_id": "ui_demo_002",
+    "raw_probability": 0.0033489351626485586
+  },
+  {
+    "transaction_id": "ui_demo_003",
+    "raw_probability": 0.001279522548429668
+  },
+  {
+    "transaction_id": "ui_demo_004",
+    "raw_probability": 0.003195663681253791
+  },
+  {
+    "transaction_id": "ui_demo_005",
+    "raw_probability": 0.008730610832571983
+  },
+  {
+    "transaction_id": "ui_demo_006",
+    "raw_probability": 0.001154320198111236
+  },
+  {
+    "transaction_id": "ui_demo_007",
+    "raw_probability": 0.4140494167804718
+  },
+  {
+    "transaction_id": "ui_demo_008",
+    "raw_probability": 0.87952721118927
+  },
+  {
+    "transaction_id": "ui_demo_009",
+    "raw_probability": 0.8731452226638794
+  },
+  {
+    "transaction_id": "ui_demo_010",
+    "raw_probability": 0.014416476711630821
+  },
+  {
+    "transaction_id": "ui_demo_011",
+    "raw_probability": 0.0041732750833034515
+  },
+  {
+    "transaction_id": "ui_demo_012",
+    "raw_probability": 0.17356257140636444
+  },
+  {
+    "transaction_id": "ui_demo_013",
+    "raw_probability": 2.4416014639427885e-05
+  },
+  {
+    "transaction_id": "ui_demo_014",
+    "raw_probability": 8.010862802620977e-05
+  },
+  {
+    "transaction_id": "ui_demo_015",
+    "raw_probability": 0.025093013420701027
+  },
+  {
+    "transaction_id": "ui_demo_016",
+    "raw_probability": 0.0008328207186423242
+  },
+  {
+    "transaction_id": "ui_demo_017",
+    "raw_probability": 0.023614756762981415
+  },
+  {
+    "transaction_id": "ui_demo_018",
+    "raw_probability": 0.001738019404001534
+  },
+  {
+    "transaction_id": "ui_demo_019",
+    "raw_probability": 0.30097514390945435
+  },
+  {
+    "transaction_id": "ui_demo_020",
+    "raw_probability": 0.8819391131401062
+  },
+  {
+    "transaction_id": "ui_demo_021",
+    "raw_probability": 0.002448609797284007
+  },
+  {
+    "transaction_id": "ui_demo_022",
+    "raw_probability": 0.005081179551780224
+  },
+  {
+    "transaction_id": "ui_demo_023",
+    "raw_probability": 0.02308480627834797
+  },
+  {
+    "transaction_id": "ui_demo_024",
+    "raw_probability": 0.0023987519089132547
+  },
+  {
+    "transaction_id": "ui_demo_025",
+    "raw_probability": 0.0010418032761663198
+  },
+  {
+    "transaction_id": "ui_demo_026",
+    "raw_probability": 0.9534502625465393
+  },
+  {
+    "transaction_id": "ui_demo_027",
+    "raw_probability": 0.881866991519928
+  },
+  {
+    "transaction_id": "ui_demo_028",
+    "raw_probability": 0.006278735585510731
+  },
+  {
+    "transaction_id": "ui_demo_029",
+    "raw_probability": 0.43271803855895996
+  },
+  {
+    "transaction_id": "ui_demo_030",
+    "raw_probability": 0.001738019404001534
+  }
+]
