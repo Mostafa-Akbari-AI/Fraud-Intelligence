@@ -1,4 +1,5 @@
-* text=auto
+
+* -text
 *.ubj binary
 *.joblib binary
 *.pdf binary
