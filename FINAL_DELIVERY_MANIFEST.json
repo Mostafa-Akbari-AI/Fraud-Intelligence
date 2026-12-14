@@ -1,0 +1,111 @@
+{
+  "release": "Fraud Intelligence WP3.1 v2",
+  "date": "2026-12-13",
+  "timezone": "Asia/Tehran",
+  "selected_model": "Verified controlled XGBoost NoGeo22",
+  "calibration": "independently fitted Platt",
+  "threshold": 0.08557672005586488,
+  "engineering_readiness": "VERIFIED local prototype and clean installed/extracted runtime",
+  "scientific_readiness": "QUALIFIED: no candidate met90% later development recall; paired intervals include zero; historical synthetic Test observed; original five-case payloads unavailable; rights/participant/organizer review remain",
+  "original_files_preservation": {
+    "status": "PASS",
+    "original_files_checked": 1639,
+    "mismatches": [],
+    "method": "Full SHA256 rehash and byte-length comparison against before-work inventory"
+  },
+  "verification": {
+    "status": "PASS",
+    "archives": [
+      {
+        "file": "Fraud_Intelligence_Competition_Final_v2.zip",
+        "bytes": 18432310,
+        "sha256": "9d00fd4ed880fee44a1edab35b7c03534172e9c28bbdf0da5737c8c74b911031",
+        "members": 278,
+        "crc": "PASS",
+        "source_member_byte_parity": "PASS"
+      },
+      {
+        "file": "Fraud_Intelligence_Final_Scientific_Documentation_v2.zip",
+        "bytes": 30927942,
+        "sha256": "8bfaf25387c3e699c7f0f7605aec51fcd4b6768124527d18c7b5a3412d309ecd",
+        "members": 249,
+        "crc": "PASS",
+        "source_member_byte_parity": "PASS"
+      },
+      {
+        "file": "Fraud_Intelligence_Superseded_Historical_Audit.zip",
+        "bytes": 1954708,
+        "sha256": "7e8e2c4c6709ccf6eae81b872aaafec439b8be61192c549cb213592390fe31e9",
+        "members": 10,
+        "crc": "PASS",
+        "source_member_byte_parity": "PASS"
+      }
+    ],
+    "fresh_final_extraction_all_bytes": "PASS",
+    "actual_final_extraction_inference": {
+      "model": "XGBoost NoGeo",
+      "q": 0.0002556413508957341,
+      "decision": 0,
+      "shap_error": 0.0
+    },
+    "runtime_files_identical_to_fresh_installed_candidate": 38,
+    "fresh_environment": "Actual setup.bat new environment; three launchers and59 tests passed; final extraction uses that independently installed interpreter",
+    "links": {
+      "application": {
+        "checked": 140,
+        "broken": []
+      },
+      "documentation": {
+        "checked": 126,
+        "broken": []
+      }
+    },
+    "privacy": "No private replay fixtures, full datasets, local histories, virtual environments, caches or credentials in final application/documentation ZIPs. Historical audit is separate and superseded."
+  },
+  "deliverables": [
+    {
+      "filename": "Fraud_Intelligence_Ablation_Correction_Report.md",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Ablation_Correction_Report.md",
+      "bytes": 9450,
+      "sha256": "79301fc9c3b5f54b8ca5b736787143f1ce0280156b654820d8c94fa402b09bb4"
+    },
+    {
+      "filename": "Fraud_Intelligence_Competition_Final_v2.zip",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Competition_Final_v2.zip",
+      "bytes": 18432310,
+      "sha256": "9d00fd4ed880fee44a1edab35b7c03534172e9c28bbdf0da5737c8c74b911031"
+    },
+    {
+      "filename": "Fraud_Intelligence_Final_Model_Selection_Report.pdf",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Final_Model_Selection_Report.pdf",
+      "bytes": 655458,
+      "sha256": "8bc799647575dc8f9e2909c0d44caa136b7ddc96c033aa20e8d435c5e0b525a2"
+    },
+    {
+      "filename": "Fraud_Intelligence_Final_Scientific_Documentation_v2.zip",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Final_Scientific_Documentation_v2.zip",
+      "bytes": 30927942,
+      "sha256": "8bfaf25387c3e699c7f0f7605aec51fcd4b6768124527d18c7b5a3412d309ecd"
+    },
+    {
+      "filename": "Fraud_Intelligence_Final_Summary_FA.md",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Final_Summary_FA.md",
+      "bytes": 6519,
+      "sha256": "487a2f6b933d609a4c9f8fcaec3a931b0426a9bbca4daf6b32356072b4e0fccd"
+    },
+    {
+      "filename": "Fraud_Intelligence_Live_Inference_Audit.md",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Live_Inference_Audit.md",
+      "bytes": 9398,
+      "sha256": "83e5b8c9903def02ba450298e21e4a0f39e483ab357a8a978464eeea62f7d737"
+    },
+    {
+      "filename": "Fraud_Intelligence_Superseded_Historical_Audit.zip",
+      "absolute_path": "C:\\Users\\Farbod Mirkazemi\\Documents\\ChatGPT\\Fraud Intelligence\\Fraud_Intelligence_WP3_1\\deliverables\\Fraud_Intelligence_Superseded_Historical_Audit.zip",
+      "bytes": 1954708,
+      "sha256": "7e8e2c4c6709ccf6eae81b872aaafec439b8be61192c549cb213592390fe31e9"
+    }
+  ],
+  "manifest_hash": "Self hash excluded to avoid circularity; exact manifest bytes and SHA256 are in adjacent sidecar",
+  "published_or_deployed": false
+}
